@@ -1,0 +1,3432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Rooms-Booking - Oxygen Orbis</title>
+    <meta property="og:title" content="Rooms-Booking - Oxygen Orbis" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./rooms-booking.css" rel="stylesheet" />
+
+      <div class="rooms-booking-container1">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div id="" class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <style>
+                  [data-theme="light"] .navigation__theme-icon--sun {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  [data-theme="light"] .navigation__theme-icon--moon {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--sun {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(-180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--moon {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  @media (prefers-reduced-motion: reduce) {
+                  .navigation, .navigation__logo, .navigation__link, .navigation__link::before, .navigation__link::after, .navigation__theme-toggle, .navigation__mobile-toggle, .navigation__mobile-menu, .navigation__mobile-item, .navigation__mobile-link, .navigation__mobile-link::before {
+                    transition: none;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="navigation-container4">
+              <div class="navigation-container5">
+                <script defer="" data-name="navigation">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Initialize theme from localStorage or system preference
+                      const initTheme = () => {
+                        const storedTheme = localStorage.getItem("theme")
+                        const prefersDark = window.matchMedia(
+                          "(prefers-color-scheme: dark)"
+                        ).matches
+                        const theme = storedTheme || (prefersDark ? "dark" : "light")
+
+                        document.documentElement.setAttribute("data-theme", theme)
+                        applyTheme(theme)
+                      }
+
+                      // Apply theme by updating active CSS variables
+                      const applyTheme = (theme) => {
+                        const root = document.documentElement
+                        const suffix = theme === "dark" ? "-dark" : "-light"
+
+                        // Update all active color variables to point to theme-specific sources
+                        const colorVariables = [
+                          "color-primary",
+                          "color-secondary",
+                          "color-accent",
+                          "color-neutral",
+                          "color-surface",
+                          "color-on-surface",
+                          "color-on-surface-secondary",
+                          "color-on-primary",
+                          "color-surface-elevated",
+                          "color-on-secondary",
+                          "color-on-accent",
+                          "color-border",
+                          "color-outline",
+                          "color-overlay",
+                          "color-backplate",
+                          "color-scrim",
+                          "color-border-active",
+                          "color-outline-active",
+                        ]
+
+                        colorVariables.forEach((variable) => {
+                          const sourceVar = `var(--${variable}${suffix})`
+                          root.style.setProperty(`--${variable}`, sourceVar)
+                        })
+                      }
+
+                      // Theme toggle functionality
+                      const themeToggle = document.getElementById("themeToggle")
+
+                      themeToggle.addEventListener("click", () => {
+                        const currentTheme = document.documentElement.getAttribute("data-theme")
+                        const newTheme = currentTheme === "light" ? "dark" : "light"
+
+                        document.documentElement.setAttribute("data-theme", newTheme)
+                        localStorage.setItem("theme", newTheme)
+                        applyTheme(newTheme)
+                      })
+
+                      // Mobile menu toggle functionality
+                      const mobileToggle = document.getElementById("mobileToggle")
+                      const mobileMenu = document.getElementById("mobileMenu")
+                      const body = document.body
+
+                      mobileToggle.addEventListener("click", () => {
+                        const isExpanded = mobileToggle.getAttribute("aria-expanded") === "true"
+
+                        mobileToggle.setAttribute("aria-expanded", !isExpanded)
+                        mobileMenu.classList.toggle("navigation__mobile-menu--active")
+
+                        // Prevent body scroll when menu is open
+                        if (!isExpanded) {
+                          body.style.overflow = "hidden"
+                        } else {
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Close mobile menu when clicking on a link
+                      const mobileLinks = document.querySelectorAll(".navigation__mobile-link")
+                      mobileLinks.forEach((link) => {
+                        link.addEventListener("click", () => {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        })
+                      })
+
+                      // Close mobile menu when clicking outside
+                      mobileMenu.addEventListener("click", (e) => {
+                        if (e.target === mobileMenu) {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Scroll behavior for navigation background
+                      const navigation = document.getElementById("navigation")
+                      let lastScroll = 0
+
+                      const handleScroll = () => {
+                        const currentScroll = window.pageYOffset
+
+                        if (currentScroll > 50) {
+                          navigation.classList.add("navigation--scrolled")
+                        } else {
+                          navigation.classList.remove("navigation--scrolled")
+                        }
+
+                        lastScroll = currentScroll
+                      }
+
+                      // Throttle scroll event for performance
+                      let scrollTimeout
+                      window.addEventListener("scroll", () => {
+                        if (!scrollTimeout) {
+                          scrollTimeout = setTimeout(() => {
+                            handleScroll()
+                            scrollTimeout = null
+                          }, 10)
+                        }
+                      })
+
+                      // Initialize theme on page load
+                      initTheme()
+
+                      // Handle initial scroll state
+                      handleScroll()
+
+                      // Listen for system theme changes
+                      window
+                        .matchMedia("(prefers-color-scheme: dark)")
+                        .addEventListener("change", (e) => {
+                          if (!localStorage.getItem("theme")) {
+                            const newTheme = e.matches ? "dark" : "light"
+                            document.documentElement.setAttribute("data-theme", newTheme)
+                            applyTheme(newTheme)
+                          }
+                        })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <nav id="navigation" class="navigation">
+              <div class="navigation__container">
+                <a href="index.html">
+                  <div
+                    aria-label="Oxygen Orbis Resort Homepage"
+                    class="navigation__logo"
+                  >
+                    <span class="navigation__logo-text">Oxygen Orbis</span>
+                    <span class="navigation__logo-tagline">Resort</span>
+                  </div>
+                </a>
+                <ul id="navigationMenu" class="navigation__menu">
+                  <li class="navigation__item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation-navigationlink1 navigation__link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation-navigationlink2 navigation__link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="menu.html">
+                      <div class="navigation-navigationlink3 navigation__link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="wellness.html">
+                      <div class="navigation-navigationlink4 navigation__link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="experiences.html">
+                      <div class="navigation-navigationlink5 navigation__link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation-navigationlink6 navigation__link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="contact.html">
+                      <div class="navigation-navigationlink7 navigation__link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="navigation__actions">
+                  <button
+                    id="themeToggle"
+                    aria-label="Toggle dark mode"
+                    class="navigation__theme-toggle"
+                  >
+                    <span
+                      class="navigation-navigationtheme-icon1 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <circle r="4" cx="12" cy="12"></circle>
+                          <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                          ></path>
+                        </g>
+                      </svg>
+                    </span>
+                    <span
+                      class="navigation-navigationtheme-icon2 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                  <button
+                    id="mobileToggle"
+                    aria-label="Toggle mobile menu"
+                    aria-expanded="false"
+                    class="navigation__mobile-toggle"
+                  >
+                    <span class="navigation-navigationmobile-icon1">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M4 5h16M4 12h16M4 19h16"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span class="navigation-navigationmobile-icon2">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M18 6L6 18M6 6l12 12"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <div id="mobileMenu" class="navigation__mobile-menu">
+                <ul class="navigation__mobile-list">
+                  <li class="navigation__mobile-item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation__mobile-link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation__mobile-link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="menu.html">
+                      <div class="navigation__mobile-link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="wellness.html">
+                      <div class="navigation__mobile-link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="experiences.html">
+                      <div class="navigation__mobile-link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation__mobile-link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="contact.html">
+                      <div class="navigation__mobile-link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="rooms-booking-container2">
+          <div class="rooms-booking-container3">
+            <style>
+                      @keyframes heroFadeIn {from {opacity: 0;
+              transform: translateY(20px);}
+              to {opacity: 1;
+              transform: translateY(0);}}
+            </style>
+          </div>
+        </div>
+        <div class="rooms-booking-container4">
+          <div class="rooms-booking-container5">
+            <style>
+              @media (prefers-reduced-motion: reduce) {
+              .hero__panel {
+                animation: none;
+                opacity: 1;
+              }
+              .room-preview-card:hover {
+                transform: translateY(-4px);
+              }
+              }
+              @media (prefers-reduced-motion: reduce) {
+              .showcase__card:hover {
+                transform: translateY(-4px);
+              }
+              .showcase__card:hover .showcase__card-media img {
+                transform: none;
+              }
+              }
+              @media (prefers-reduced-motion: reduce) {
+              .inclusions__card:hover {
+                transform: translateY(-4px);
+              }
+              }
+              @media (prefers-reduced-motion: reduce) {
+              .pricing__card:hover {
+                transform: translateY(-4px);
+              }
+              }
+              @media (prefers-reduced-motion: reduce) {
+              .floating-cta:hover {
+                transform: scale(1.05);
+              }
+              }
+              * {
+                transition: background-color 0.3s ease, color 0.3s ease,
+                    border-color 0.3s ease;
+              }
+              button, a {
+                transition: background-color 0.3s ease, color 0.3s ease,
+                    border-color 0.3s ease,
+                    transform var(--animation-duration-standard)
+                      var(--animation-curve-primary),
+                    box-shadow var(--animation-duration-standard)
+                      var(--animation-curve-primary);
+              }
+            </style>
+          </div>
+        </div>
+        <div class="rooms-booking-container6">
+          <div class="rooms-booking-container7">
+            <script defer="" data-name="rooms-and-booking">
+              document.addEventListener('DOMContentLoaded', function() {
+                (function(){
+                  // Intersection Observer for fade-in animations
+                  const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: "0px 0px -50px 0px",
+                  }
+
+                  const fadeElements = document.querySelectorAll(
+                    ".showcase__card, .inclusions__card, .pricing__card, .availability__info-card"
+                  )
+
+                  const fadeObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry, index) => {
+                      if (entry.isIntersecting) {
+                        setTimeout(() => {
+                          entry.target.style.opacity = "1"
+                          entry.target.style.transform = "translateY(0)"
+                        }, index * 100)
+                        fadeObserver.unobserve(entry.target)
+                      }
+                    })
+                  }, observerOptions)
+
+                  fadeElements.forEach((el) => {
+                    el.style.opacity = "0"
+                    el.style.transform = "translateY(20px)"
+                    el.style.transition = "opacity 0.6s ease, transform 0.6s ease"
+                    fadeObserver.observe(el)
+                  })
+
+                  // Parallax effect for hero video
+                  const heroVideo = document.getElementById("hero")
+                  if (heroVideo) {
+                    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
+
+                    if (!mediaQuery.matches) {
+                      let ticking = false
+
+                      window.addEventListener("scroll", () => {
+                        if (!ticking) {
+                          window.requestAnimationFrame(() => {
+                            const scrolled = window.pageYOffset
+                            const heroHeight = heroVideo.offsetHeight
+
+                            if (scrolled < heroHeight) {
+                              const parallax = scrolled * 0.5
+                              heroVideo.style.transform = `translateY(${parallax}px)`
+                            }
+
+                            ticking = false
+                          })
+
+                          ticking = true
+                        }
+                      })
+                    }
+                  }
+
+                  // Smooth scroll for card bands
+                  const cardBands = document.querySelectorAll(
+                    ".hero__card-band, .showcase__carousel"
+                  )
+                  cardBands.forEach((band) => {
+                    let isDown = false
+                    let startX
+                    let scrollLeft
+
+                    band.addEventListener("mousedown", (e) => {
+                      isDown = true
+                      band.style.cursor = "grabbing"
+                      startX = e.pageX - band.offsetLeft
+                      scrollLeft = band.scrollLeft
+                    })
+
+                    band.addEventListener("mouseleave", () => {
+                      isDown = false
+                      band.style.cursor = "grab"
+                    })
+
+                    band.addEventListener("mouseup", () => {
+                      isDown = false
+                      band.style.cursor = "grab"
+                    })
+
+                    band.addEventListener("mousemove", (e) => {
+                      if (!isDown) return
+                      e.preventDefault()
+                      const x = e.pageX - band.offsetLeft
+                      const walk = (x - startX) * 2
+                      band.scrollLeft = scrollLeft - walk
+                    })
+                  })
+
+                  // Update availability timestamp
+                  const updateTimestamp = () => {
+                    const timeElement = document.querySelector(".availability__timeline-time")
+                    if (timeElement) {
+                      const now = new Date()
+                      const timeString = now.toLocaleTimeString("en-US", {
+                        hour: "numeric",
+                        minute: "2-digit",
+                        hour12: true,
+                      })
+                      timeElement.textContent = `Updated at ${timeString}`
+                    }
+                  }
+
+                  updateTimestamp()
+                  setInterval(updateTimestamp, 60000)
+
+                  // Floating CTA hide on scroll down, show on scroll up
+                  let lastScrollTop = 0
+                  const floatingCta = document.querySelector(".floating-cta")
+
+                  if (floatingCta) {
+                    window.addEventListener(
+                      "scroll",
+                      () => {
+                        const scrollTop =
+                          window.pageYOffset || document.documentElement.scrollTop
+
+                        if (scrollTop > lastScrollTop && scrollTop > 300) {
+                          floatingCta.style.transform = "translateY(150px)"
+                        } else {
+                          floatingCta.style.transform = "translateY(0)"
+                        }
+
+                        lastScrollTop = scrollTop <= 0 ? 0 : scrollTop
+                      },
+                      false
+                    )
+                  }
+                })()
+              });
+            </script>
+          </div>
+        </div>
+        <section id="hero" class="hero1">
+          <video
+            src="https://videos.pexels.com/video-files/27199034/12092974_640_360_30fps.mp4"
+            loop="true"
+            muted="true"
+            autoplay="true"
+            aria-hidden="true"
+            playsinline="true"
+            class="hero__video1"
+          ></video>
+          <div aria-hidden="true" class="hero__overlay"></div>
+          <div class="hero__content">
+            <div class="hero__panel1">
+              <h1 class="hero-title">
+                Welcome to Oxygen Orbis Resort — Luxury. Leisure. Lifestyle.
+              </h1>
+              <p class="hero-subtitle">
+                <span>
+                  Experience Ibadan's most refined stay: five distinct Classes
+                  of rooms and suites
+                </span>
+                <br />
+                <span>
+                  crafted for comfort, privacy, and cinematic relaxation.
+                </span>
+                Experience Ibadan's most refined stay: five distinct rooms and
+                suites crafted for comfort, privacy, and cinematic relaxation.
+              </p>
+              <a
+                href="https://examplelink.com"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                <div
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  aria-label="Book your stay at Oxygen Orbis Resort"
+                  class="btn-primary btn-lg btn"
+                >
+                  <span>Book Now</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="hero__intro">
+            <p class="section-subtitle">
+              Select your room below — each card reveals real‑time details,
+              crisp imagery, and a direct booking link for seamless
+              reservations.
+            </p>
+          </div>
+          <div class="hero__card-band rooms-booking-herocard-band">
+            <article
+              role="group"
+              aria-label="Standard Room preview"
+              class="room-preview-card"
+            >
+              <div
+                aria-hidden="true"
+                class="rooms-booking-room-preview-cardimage1 room-preview-card__image"
+              ></div>
+              <div class="room-preview-card__content">
+                <h3>Standard</h3>
+                <p class="room-preview-card__price">₦30,000</p>
+              </div>
+            </article>
+            <article
+              role="group"
+              aria-label="Classic Room preview"
+              class="room-preview-card"
+            >
+              <div
+                aria-hidden="true"
+                class="rooms-booking-room-preview-cardimage2 room-preview-card__image"
+              ></div>
+              <div class="room-preview-card__content">
+                <h3>Classic</h3>
+                <p class="room-preview-card__price">₦35,000</p>
+              </div>
+            </article>
+            <article
+              role="group"
+              aria-label="Deluxe Room preview"
+              class="room-preview-card"
+            >
+              <div
+                aria-hidden="true"
+                class="rooms-booking-room-preview-cardimage3 room-preview-card__image"
+              ></div>
+              <div class="room-preview-card__content">
+                <h3>Deluxe</h3>
+                <p class="room-preview-card__price">₦44,000</p>
+              </div>
+            </article>
+            <article
+              role="group"
+              aria-label="Diplomatic Room preview"
+              class="room-preview-card"
+            >
+              <div
+                aria-hidden="true"
+                class="rooms-booking-room-preview-cardimage4 room-preview-card__image"
+              ></div>
+              <div class="room-preview-card__content">
+                <h3>Diplomatic</h3>
+                <p class="room-preview-card__price">₦55,000</p>
+              </div>
+            </article>
+            <article
+              role="group"
+              aria-label="Executive Suite preview"
+              class="room-preview-card"
+            >
+              <div
+                aria-hidden="true"
+                class="rooms-booking-room-preview-cardimage5 room-preview-card__image"
+              ></div>
+              <div class="room-preview-card__content">
+                <h3>Executive</h3>
+                <p class="room-preview-card__price">₦77,000</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="showcase" class="showcase">
+          <div class="showcase__container">
+            <div class="showcase__carousel">
+              <article
+                role="group"
+                aria-label="Standard Room - ₦30,000 per night"
+                class="showcase__card"
+              >
+                <div class="showcase__card-media">
+                  <img
+                    alt="Standard Room with wooden interior and cozy ambiance"
+                    src="https://images.pexels.com/photos/11038192/pexels-photo-11038192.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                    loading="lazy"
+                  />
+                  <div aria-hidden="true" class="showcase__card-overlay"></div>
+                  <div class="showcase__card-info">
+                    <span class="showcase__card-label">Standard Room</span>
+                    <span class="showcase__card-price">₦30,000</span>
+                  </div>
+                </div>
+                <div class="showcase__card-content">
+                  <div class="showcase__card-header">
+                    <h3 class="showcase__card-title">
+                      Standard Room — Cozy, refined comfort
+                    </h3>
+                    <div class="showcase__card-badge">
+                      <svg
+                        width="16"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 6L9 17l-5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>limited</span>
+                    </div>
+                  </div>
+                  <p class="showcase__card-description">
+                    Wooden interior with warm ambient lighting, 55" smart TV,
+                    mini-fridge, plush queen bed, complimentary breakfast,
+                    complimentary WiFi, direct pool access. Perfect for restful
+                    city stays.
+                  </p>
+                  <ul class="showcase__card-features">
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Queen Bed</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 12h14m-7-7v14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>55" Smart TV</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Breakfast</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Pool Access</span>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://examplelink.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Book Standard Room"
+                      class="btn-primary btn"
+                    >
+                      <span>Book Now</span>
+                    </div>
+                  </a>
+                </div>
+              </article>
+              <article
+                role="group"
+                aria-label="Classic Room - ₦35,000 per night"
+                class="showcase__card"
+              >
+                <div class="showcase__card-media">
+                  <img
+                    alt="Classic Room with elevated comfort and ambient lighting"
+                    src="https://images.pexels.com/photos/12277300/pexels-photo-12277300.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                    loading="lazy"
+                  />
+                  <div aria-hidden="true" class="showcase__card-overlay"></div>
+                  <div class="showcase__card-info">
+                    <span class="showcase__card-label">Classic Room</span>
+                    <span class="showcase__card-price">₦35,000</span>
+                  </div>
+                </div>
+                <div class="showcase__card-content">
+                  <div class="showcase__card-header">
+                    <h3 class="showcase__card-title">
+                      Classic Room — Elevated comfort
+                    </h3>
+                    <div
+                      class="showcase__card-badge--limited showcase__card-badge"
+                    >
+                      <svg
+                        width="16"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 6L9 17l-5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Limited</span>
+                    </div>
+                  </div>
+                  <p class="showcase__card-description">
+                    Slightly larger layout with curated décor, ambient mood
+                    lighting, 55" smart TV, fridge, comfortable seating nook,
+                    complimentary breakfast, WiFi, pool access. Ideal for
+                    extended relaxation.
+                  </p>
+                  <ul class="showcase__card-features">
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Larger Layout</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 12h14m-7-7v14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>55" Smart TV</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Breakfast</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Pool Access</span>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://examplelink.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Book Classic Room"
+                      class="btn-primary btn"
+                    >
+                      <span>Book Now</span>
+                    </div>
+                  </a>
+                </div>
+              </article>
+              <article
+                role="group"
+                aria-label="Deluxe Room - ₦44,000 per night"
+                class="showcase__card"
+              >
+                <div class="showcase__card-media">
+                  <img
+                    alt="Deluxe Room with scenic window retreat and elegant finishes"
+                    src="https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                    loading="lazy"
+                  />
+                  <div aria-hidden="true" class="showcase__card-overlay"></div>
+                  <div class="showcase__card-info">
+                    <span class="showcase__card-label">Deluxe Room</span>
+                    <span class="showcase__card-price">₦44,000</span>
+                  </div>
+                </div>
+                <div class="showcase__card-content">
+                  <div class="showcase__card-header">
+                    <h3 class="showcase__card-title">
+                      Deluxe Room — Scenic window retreat
+                    </h3>
+                    <div
+                      class="showcase__card-badge--limited showcase__card-badge"
+                    >
+                      <svg
+                        width="16"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 6L9 17l-5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>limited</span>
+                    </div>
+                  </div>
+                  <p class="showcase__card-description">
+                    Window bed with serene resort views, elegant wooden
+                    finishes, 55" smart TV, fridge, breakfast included,
+                    high-speed WiFi, full pool privileges. Designed for tranquil
+                    mornings and cinematic evenings.
+                  </p>
+                  <ul class="showcase__card-features">
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Window Views</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 12h14m-7-7v14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>55" Smart TV</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Breakfast</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Pool Access</span>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://examplelink.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Book Deluxe Room"
+                      class="btn-primary btn"
+                    >
+                      <span>Book Now</span>
+                    </div>
+                  </a>
+                </div>
+              </article>
+              <article
+                role="group"
+                aria-label="Diplomatic Room - ₦55,000 per night"
+                class="showcase__card"
+              >
+                <div class="showcase__card-media">
+                  <img
+                    alt="Diplomatic Room with executive elegance and refined decor"
+                    src="https://images.pexels.com/photos/14547145/pexels-photo-14547145.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                    loading="lazy"
+                  />
+                  <div aria-hidden="true" class="showcase__card-overlay"></div>
+                  <div class="showcase__card-info">
+                    <span class="showcase__card-label">Diplomatic Room</span>
+                    <span class="showcase__card-price">₦55,000</span>
+                  </div>
+                </div>
+                <div class="showcase__card-content">
+                  <div class="showcase__card-header">
+                    <h3 class="showcase__card-title">
+                      Diplomatic Room — Executive elegance
+                    </h3>
+                    <div
+                      class="showcase__card-badge showcase__card-badge--request"
+                    >
+                      <svg
+                        width="16"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 6L9 17l-5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>By Request</span>
+                    </div>
+                  </div>
+                  <p class="showcase__card-description">
+                    Thoughtful luxury with refined décor, expansive window
+                    views, premium bedding, 55" smart TV, fridge, complimentary
+                    breakfast, fast WiFi, exclusive pool access. For guests who
+                    expect distinction.
+                  </p>
+                  <ul class="showcase__card-features">
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Premium Bedding</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 12h14m-7-7v14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>55" Smart TV</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Breakfast</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Pool Access</span>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://examplelink.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Book Diplomatic Room"
+                      class="btn-primary btn"
+                    >
+                      <span>Book Now</span>
+                    </div>
+                  </a>
+                </div>
+              </article>
+              <article
+                role="group"
+                aria-label="Executive Suite - ₦77,000 per night"
+                class="showcase__card"
+              >
+                <div class="showcase__card-media">
+                  <img
+                    alt="Executive Suite with signature suite experience and spacious living areas"
+                    src="https://images.pexels.com/photos/18801079/pexels-photo-18801079.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                    loading="lazy"
+                  />
+                  <div aria-hidden="true" class="showcase__card-overlay"></div>
+                  <div class="showcase__card-info">
+                    <span class="showcase__card-label">Executive Suite</span>
+                    <span class="showcase__card-price">₦77,000</span>
+                  </div>
+                </div>
+                <div class="showcase__card-content">
+                  <div class="showcase__card-header">
+                    <h3 class="showcase__card-title">
+                      Executive Suite — Signature suite experience
+                    </h3>
+                    <div
+                      class="showcase__card-badge showcase__card-badge--request"
+                    >
+                      <svg
+                        width="16"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 6L9 17l-5-5"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Confirmation Required</span>
+                    </div>
+                  </div>
+                  <p class="showcase__card-description">
+                    Generous living and bedroom areas, two flat-screen TVs,
+                    bespoke wooden finishes, spacious seating, mini-bar fridge,
+                    complimentary breakfast, high-speed WiFi, full pool access.
+                    The ultimate in privacy and couture comfort.
+                  </p>
+                  <ul class="showcase__card-features">
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>2 Living Areas</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 12h14m-7-7v14"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>2 Flat-Screen TVs</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Breakfast</span>
+                    </li>
+                    <li>
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Full Pool Access</span>
+                    </li>
+                  </ul>
+                  <a
+                    href="https://examplelink.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Book Executive Suite"
+                      class="btn-primary btn"
+                    >
+                      <span>Book Now</span>
+                    </div>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section id="inclusions" class="inclusions">
+          <div class="inclusions__container">
+            <div class="inclusions__header">
+              <h2 class="section-title">Guest Inclusions &amp; Booking</h2>
+              <p class="section-subtitle">
+                Every stay at Oxygen Orbis Resort is enriched with complimentary
+                amenities and personalized service
+              </p>
+            </div>
+            <div class="inclusions__grid">
+              <article class="inclusions__card--feature inclusions__card">
+                <div
+                  class="rooms-booking-inclusionscard-image inclusions__card-image"
+                >
+                  <div
+                    aria-hidden="true"
+                    class="inclusions__card-overlay"
+                  ></div>
+                </div>
+                <div class="inclusions__card-content">
+                  <div aria-hidden="true" class="inclusions__card-icon">
+                    <svg
+                      width="32"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="32"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"
+                        ></path>
+                        <circle r="2" cx="4" cy="20"></circle>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="inclusions__card-title">
+                    Welcome Amenity &amp; Daily Services
+                  </h3>
+                  <p class="inclusions__card-description">
+                    All stays include a curated welcome amenity, daily
+                    complimentary breakfast, high-speed WiFi, and full access to
+                    the resort pool and outdoor leisure areas.
+                  </p>
+                </div>
+              </article>
+              <article class="inclusions__card">
+                <div aria-hidden="true" class="inclusions__card-icon">
+                  <svg
+                    width="28"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M10 2v2m4-2v2m2 4a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1M6 2v2"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="inclusions__card-title">Complimentary Breakfast</h3>
+                <p class="inclusions__card-description">
+                  Start each day with a carefully prepared breakfast featuring
+                  local and international flavors, served fresh daily.
+                </p>
+              </article>
+              <article class="inclusions__card">
+                <div aria-hidden="true" class="inclusions__card-icon">
+                  <svg
+                    width="28"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 20h.01M2 8.82a15 15 0 0 1 20 0M5 12.859a10 10 0 0 1 14 0m-10.5 3.57a5 5 0 0 1 7 0"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="inclusions__card-title">High-Speed WiFi</h3>
+                <p class="inclusions__card-description">
+                  Stay connected with complimentary high-speed internet
+                  throughout the resort, perfect for business and leisure.
+                </p>
+              </article>
+              <article class="inclusions__card">
+                <div aria-hidden="true" class="inclusions__card-icon">
+                  <svg
+                    width="28"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="inclusions__card-title">Exclusive Pool Access</h3>
+                <p class="inclusions__card-description">
+                  Enjoy unlimited access to our pristine resort pool and outdoor
+                  lounge areas throughout your stay.
+                </p>
+              </article>
+              <article class="inclusions__card">
+                <div aria-hidden="true" class="inclusions__card-icon">
+                  <svg
+                    width="28"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="28"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M8 2v4m8-4v4"></path>
+                      <rect x="3" y="4" rx="2" width="18" height="18"></rect>
+                      <path d="M3 10h18"></path>
+                    </g>
+                  </svg>
+                </div>
+                <h3 class="inclusions__card-title">Flexible Booking</h3>
+                <p class="inclusions__card-description">
+                  <span>
+                    Secure online booking with our external partner. Select your
+                    room,
+                  </span>
+                  <br />
+                  <span>choose dates, and confirm instantly.</span>
+                  Secure online booking with our external partner. Select your
+                  room, choose dates, and confirm instantly at
+                  https://examplelink.com
+                </p>
+              </article>
+            </div>
+            <div class="inclusions__cta">
+              <div class="inclusions__cta-content">
+                <h3 class="inclusions__cta-title">
+                  Need Assistance with Your Booking?
+                </h3>
+                <p class="inclusions__cta-description">
+                  Our reservations team is available to arrange special
+                  requests, transfers, or bespoke experiences tailored to your
+                  needs.
+                </p>
+                <div class="inclusions__cta-actions">
+                  <a href="tel:+2348060648413">
+                    <div
+                      aria-label="Call Oxygen Orbis Resort reservations"
+                      class="btn-primary btn"
+                    >
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Call / WhatsApp</span>
+                    </div>
+                  </a>
+                  <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                    <div
+                      aria-label="Email Oxygen Orbis Resort reservations"
+                      class="btn-outline btn"
+                    >
+                      <svg
+                        width="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            x="2"
+                            y="4"
+                            rx="2"
+                            width="20"
+                            height="16"
+                          ></rect>
+                        </g>
+                      </svg>
+                      <span>Email Us</span>
+                    </div>
+                  </a>
+                </div>
+                <p class="inclusions__cta-contact">
+                  +234 806 064 8413 • bookings.oxygenorbis@gmail.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="pricing" class="pricing">
+          <div class="pricing__container">
+            <div class="pricing__featured">
+              <div class="pricing__featured-card">
+                <div
+                  class="rooms-booking-pricingfeatured-image pricing__featured-image"
+                >
+                  <div
+                    aria-hidden="true"
+                    class="pricing__featured-overlay"
+                  ></div>
+                </div>
+                <div class="pricing__featured-info">
+                  <h2 class="section-title">Room Pricing &amp; Availability</h2>
+                  <p class="section-content">
+                    Choose from five meticulously designed accommodations, each
+                    offering distinct ambiance and premium inclusions. Rates
+                    shown are per night and include breakfast, WiFi, and full
+                    pool access.
+                  </p>
+                  <div class="pricing__featured-note">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"
+                        ></path>
+                        <circle r="2" cx="4" cy="20"></circle>
+                      </g>
+                    </svg>
+                    <span>
+                      All rates are subject to availability and may vary by
+                      season
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pricing__grid">
+              <article
+                role="region"
+                aria-labelledby="standard-room-pricing"
+                class="pricing__card"
+              >
+                <div class="pricing__card-header">
+                  <h3 id="standard-room-pricing" class="pricing__card-title">
+                    Standard Room
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Available"
+                    class="pricing__card-status--available pricing__card-status"
+                  >
+                    Available
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>₦30,000</span></div>
+                <p class="pricing__card-rate">per night</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Cozy wooden interior</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>55" Smart TV</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Mini-fridge</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Complimentary breakfast</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pool access</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book Standard Room"
+                    class="btn-primary btn"
+                  >
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </article>
+              <article
+                role="region"
+                aria-labelledby="classic-room-pricing"
+                class="pricing__card"
+              >
+                <div class="pricing__card-header">
+                  <h3 id="classic-room-pricing" class="pricing__card-title">
+                    Classic Room
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Limited availability"
+                    class="pricing__card-status--limited pricing__card-status"
+                  >
+                    Limited
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>₦35,000</span></div>
+                <p class="pricing__card-rate">per night</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Larger layout</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Ambient lighting</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>55" Smart TV &amp; fridge</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Complimentary breakfast</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pool access</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book Classic Room"
+                    class="btn-primary btn"
+                  >
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </article>
+              <article
+                role="region"
+                aria-labelledby="deluxe-room-pricing"
+                class="pricing__card"
+              >
+                <div class="pricing__card-header">
+                  <h3 id="deluxe-room-pricing" class="pricing__card-title">
+                    Deluxe Room
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Few rooms left"
+                    class="pricing__card-status--limited pricing__card-status"
+                  >
+                    Few Left
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>₦44,000</span></div>
+                <p class="pricing__card-rate">per night</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Scenic window bed view</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Elegant wooden finish</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>55" Smart TV &amp; fridge</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Complimentary breakfast</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pool access</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book Deluxe Room"
+                    class="btn-primary btn"
+                  >
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </article>
+              <article
+                role="region"
+                aria-labelledby="diplomatic-room-pricing"
+                class="pricing__card pricing__card--highlight"
+              >
+                <div aria-hidden="true" class="pricing__card-ribbon">
+                  <span>Popular</span>
+                </div>
+                <div class="pricing__card-header">
+                  <h3 id="diplomatic-room-pricing" class="pricing__card-title">
+                    Diplomatic Room
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Available by request"
+                    class="pricing__card-status--request pricing__card-status"
+                  >
+                    By Request
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>₦55,000</span></div>
+                <p class="pricing__card-rate">per night</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Refined décor</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Premium comfort &amp; window views</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>55" Smart TV &amp; fridge</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Complimentary breakfast</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pool access</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book Diplomatic Room"
+                    class="btn-primary btn"
+                  >
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </article>
+              <article
+                role="region"
+                aria-labelledby="executive-suite-pricing"
+                class="pricing__card pricing__card--premium"
+              >
+                <div
+                  aria-hidden="true"
+                  class="pricing__card-ribbon--premium pricing__card-ribbon"
+                >
+                  <span>Premium</span>
+                </div>
+                <div class="pricing__card-header">
+                  <h3 id="executive-suite-pricing" class="pricing__card-title">
+                    Executive Suite
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Subject to confirmation"
+                    class="pricing__card-status--request pricing__card-status"
+                  >
+                    Confirmation Required
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>₦77,000</span></div>
+                <p class="pricing__card-rate">per night</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Expansive living + bedroom</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>2 flat-screen TVs</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Panoramic views &amp; wood finishes</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Complimentary breakfast</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Full pool access</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book Executive Suite"
+                    class="btn-primary btn"
+                  >
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </article>
+              <article
+                role="region"
+                aria-labelledby="group-booking"
+                class="pricing__card"
+              >
+                <div class="pricing__card-header">
+                  <h3 id="group-booking" class="pricing__card-title">
+                    Group Bookings
+                  </h3>
+                  <span
+                    role="status"
+                    aria-label="Contact for pricing"
+                    class="pricing__card-status--contact pricing__card-status"
+                  >
+                    Contact Us
+                  </span>
+                </div>
+                <div class="pricing__card-price"><span>Custom</span></div>
+                <p class="pricing__card-rate">pricing available</p>
+                <ul class="pricing__card-features">
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Multiple rooms</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Special rates</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Dedicated coordinator</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Flexible cancellation</span>
+                  </li>
+                  <li>
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Priority availability</span>
+                  </li>
+                </ul>
+                <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                  <div
+                    aria-label="Contact for group booking"
+                    class="btn-outline btn"
+                  >
+                    <span>Contact Us</span>
+                  </div>
+                </a>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section id="availability" class="availability">
+          <div class="availability__container">
+            <div class="availability__primary">
+              <h2 class="section-title">
+                Real-Time Availability &amp; Booking
+              </h2>
+              <p class="section-subtitle">
+                Live updates ensure you always see current availability. Green
+                indicates available, amber shows limited, and red means sold
+                out.
+              </p>
+              <div
+                role="status"
+                aria-live="polite"
+                class="availability__timeline"
+              >
+                <div class="availability__timeline-header">
+                  <h3 class="availability__timeline-title">
+                    Current Room Status
+                  </h3>
+                  <span class="availability__timeline-time">
+                    Updated just now
+                  </span>
+                </div>
+                <div class="availability__timeline-grid">
+                  <div class="availability__timeline-item">
+                    <div
+                      aria-hidden="true"
+                      class="availability__timeline-dot availability__timeline-dot--available"
+                    ></div>
+                    <span class="availability__timeline-label">
+                      Standard Room
+                    </span>
+                    <span class="availability__timeline-status">
+                      Unavailable
+                    </span>
+                  </div>
+                  <div class="availability__timeline-item">
+                    <div
+                      aria-hidden="true"
+                      class="availability__timeline-dot availability__timeline-dot--limited"
+                    ></div>
+                    <span class="availability__timeline-label">
+                      Classic Room
+                    </span>
+                    <span class="availability__timeline-status">
+                      Unavailable
+                    </span>
+                  </div>
+                  <div class="availability__timeline-item">
+                    <div
+                      aria-hidden="true"
+                      class="availability__timeline-dot availability__timeline-dot--limited"
+                    ></div>
+                    <span class="availability__timeline-label">
+                      Deluxe Room
+                    </span>
+                    <span class="availability__timeline-status">Few Left</span>
+                  </div>
+                  <div class="availability__timeline-item">
+                    <div
+                      aria-hidden="true"
+                      class="availability__timeline-dot availability__timeline-dot--request"
+                    ></div>
+                    <span class="availability__timeline-label">
+                      Diplomatic Room
+                    </span>
+                    <span class="availability__timeline-status">
+                      By Request
+                    </span>
+                  </div>
+                  <div class="availability__timeline-item">
+                    <div
+                      aria-hidden="true"
+                      class="availability__timeline-dot availability__timeline-dot--request"
+                    ></div>
+                    <span class="availability__timeline-label">
+                      Executive Suite
+                    </span>
+                    <span class="availability__timeline-status">
+                      Confirmation Required
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="availability__info-cards">
+                <article
+                  class="availability__info-card rooms-booking-availabilityinfo-card1"
+                >
+                  <div aria-hidden="true" class="availability__info-icon">
+                    <svg
+                      width="28"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="28"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M8 2v4m8-4v4"></path>
+                        <rect x="3" y="4" rx="2" width="18" height="18"></rect>
+                        <path d="M3 10h18"></path>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 class="availability__info-title">
+                    Flexible Dates, Best Rates
+                  </h3>
+                  <p class="availability__info-description">
+                    Not seeing your room? Try adjusting dates — our calendar
+                    dynamically recalculates rates and openings to find the best
+                    available options for your stay.
+                  </p>
+                </article>
+                <article class="availability__info-card">
+                  <div aria-hidden="true" class="availability__info-icon">
+                    <svg
+                      width="28"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="28"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3 class="availability__info-title">
+                    Group &amp; Extended Stays
+                  </h3>
+                  <p class="availability__info-description">
+                    Planning a longer visit or group booking? Contact our
+                    reservations team for bespoke packages, room block pricing,
+                    and priority availability.
+                  </p>
+                </article>
+                <article
+                  class="availability__info-card rooms-booking-availabilityinfo-card3"
+                >
+                  <div aria-hidden="true" class="availability__info-icon">
+                    <svg
+                      width="28"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="28"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M20 6L9 17l-5-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3 class="availability__info-title">
+                    Guarantee &amp; Cancellation
+                  </h3>
+                  <p class="availability__info-description">
+                    Transparent policies protect your reservation. Rates shown
+                    include complimentary breakfast, WiFi, and pool access.
+                    Cancellation terms appear at checkout — flexible options
+                    available.
+                  </p>
+                </article>
+              </div>
+            </div>
+            <aside class="availability__cta">
+              <div class="availability__cta-card">
+                <h3 class="availability__cta-title">Reserve Your Stay</h3>
+                <p class="availability__cta-description">
+                  Book now to secure your preferred room. Click any Book Now
+                  button to open the external booking flow and complete your
+                  reservation.
+                </p>
+                <a
+                  href="https://examplelink.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    aria-label="Book your stay at Oxygen Orbis Resort"
+                    class="btn-primary btn-lg btn"
+                  >
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M8 2v4m8-4v4"></path>
+                        <rect x="3" y="4" rx="2" width="18" height="18"></rect>
+                        <path d="M3 10h18"></path>
+                      </g>
+                    </svg>
+                    <span>Book Now</span>
+                  </div>
+                </a>
+              </div>
+              <div
+                class="availability__cta-card availability__cta-card--secondary"
+              >
+                <h4 class="availability__cta-subtitle">Need Assistance?</h4>
+                <p class="availability__cta-text">
+                  Speak with our reservations team for immediate support and
+                  tailored availability checks.
+                </p>
+                <div class="availability__cta-actions">
+                  <a href="tel:+2348060648413">
+                    <div
+                      aria-label="Call reservations"
+                      class="btn-sm btn-outline btn"
+                    >
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Call / WhatsApp</span>
+                    </div>
+                  </a>
+                  <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                    <div
+                      aria-label="Email reservations"
+                      class="btn-sm btn-outline btn"
+                    >
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            x="2"
+                            y="4"
+                            rx="2"
+                            width="20"
+                            height="16"
+                          ></rect>
+                        </g>
+                      </svg>
+                      <span>Email</span>
+                    </div>
+                  </a>
+                </div>
+                <p class="availability__cta-contact">+234 806 064 8413</p>
+              </div>
+              <div class="availability__cta-card availability__cta-card--info">
+                <h4 class="availability__cta-subtitle">Fast Confirmation</h4>
+                <p class="availability__cta-text">
+                  Secure payment options and instant booking confirmation. All
+                  major credit cards accepted.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+        <a
+          href="https://examplelink.com"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          <div
+            rel="noopener noreferrer"
+            target="_blank"
+            aria-label="Book your stay - Floating action button"
+            class="floating-cta"
+          >
+            <svg
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+              height="24"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <g
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 2v4m8-4v4"></path>
+                <rect x="3" y="4" rx="2" width="18" height="18"></rect>
+                <path d="M3 10h18"></path>
+              </g>
+            </svg>
+            <span>Book Your Stay</span>
+          </div>
+        </a>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container1">
+            <div class="footer-container2">
+              <div class="footer-container3">
+                <style>
+                  @media (prefers-reduced-motion: reduce) {
+                  .footer-luxury * {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="footer-container4">
+              <div class="footer-container5">
+                <script defer="" data-name="footer-oxygen-orbis">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Newsletter Form Handling
+                      const newsletterForm = document.getElementById("footer-newsletter-form")
+                      const newsletterStatus = document.getElementById("footer-newsletter-status")
+
+                      if (newsletterForm && newsletterStatus) {
+                        newsletterForm.addEventListener("submit", function (e) {
+                          e.preventDefault()
+
+                          const emailInput = document.getElementById("footer-newsletter-email")
+                          const email = emailInput.value.trim()
+
+                          // Simple email validation
+                          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+                          if (emailRegex.test(email)) {
+                            newsletterStatus.textContent = "Thank you for subscribing!"
+                            newsletterStatus.className = "footer-newsletter-status success"
+                            emailInput.value = ""
+
+                            // Clear message after 5 seconds
+                            setTimeout(function () {
+                              newsletterStatus.textContent = ""
+                              newsletterStatus.className = "footer-newsletter-status"
+                            }, 5000)
+                          } else {
+                            newsletterStatus.textContent = "Please enter a valid email address."
+                            newsletterStatus.className = "footer-newsletter-status error"
+                          }
+                        })
+                      }
+
+                      // Scroll to Top Button
+                      const scrollTopButton = document.getElementById("footer-scroll-top")
+
+                      if (scrollTopButton) {
+                        // Show/hide button based on scroll position
+                        window.addEventListener("scroll", function () {
+                          if (window.scrollY > 500) {
+                            scrollTopButton.classList.add("visible")
+                          } else {
+                            scrollTopButton.classList.remove("visible")
+                          }
+                        })
+
+                        // Scroll to top smoothly
+                        scrollTopButton.addEventListener("click", function () {
+                          window.scrollTo({
+                            top: 0,
+                            behavior: "smooth",
+                          })
+                        })
+                      }
+
+                      // Animate elements on scroll
+                      const observerOptions = {
+                        threshold: 0.1,
+                        rootMargin: "0px 0px -50px 0px",
+                      }
+
+                      const observer = new IntersectionObserver(function (entries) {
+                        entries.forEach(function (entry) {
+                          if (entry.isIntersecting) {
+                            entry.target.style.opacity = "1"
+                            entry.target.style.transform = "translateY(0)"
+                          }
+                        })
+                      }, observerOptions)
+
+                      // Observe footer sections
+                      const footerSections = document.querySelectorAll(
+                        ".footer-brand-section, .footer-links-section, .footer-contact-section, .footer-newsletter-section"
+                      )
+                      footerSections.forEach(function (section) {
+                        section.style.opacity = "0"
+                        section.style.transform = "translateY(2rem)"
+                        section.style.transition = "opacity 0.8s ease-out, transform 0.8s ease-out"
+                        observer.observe(section)
+                      })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <footer id="footer-oxygen-orbis" class="footer-luxury">
+              <div class="footer-decorative-overlay"></div>
+              <div class="footer-container">
+                <div class="footer-content">
+                  <div class="footer-brand-section">
+                    <div class="footer-logo-wrapper">
+                      <h2 class="footer-logo-text">Oxygen Orbis Resort</h2>
+                      <div class="footer-logo-accent"></div>
+                    </div>
+                    <p class="footer-tagline">Luxury. Leisure. Lifestyle.</p>
+                    <p class="footer-description">
+                      Experience world-class hospitality in the heart of Ibadan,
+                      where every moment is crafted for your comfort and every
+                      detail speaks of elegance.
+                    </p>
+                    <div class="footer-social-section">
+                      <h3 class="footer-social-title">Connect With Us</h3>
+                      <div class="footer-social-links">
+                        <a
+                          href="https://www.instagram.com/oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Instagram"
+                            class="footer-footer-social-link1 footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              >
+                                <rect
+                                  x="2"
+                                  y="2"
+                                  rx="5"
+                                  ry="5"
+                                  width="20"
+                                  height="20"
+                                ></rect>
+                                <path
+                                  d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"
+                                ></path>
+                              </g>
+                            </svg>
+                            <span>Instagram</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Facebook"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>Facebook</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://tiktok.com/@oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on TikTok"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M12 2v20m0-20a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.5V18a6 6 0 1 1-6-6c.34 0 .68.03 1 .09"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>TikTok</span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="footer-links-section">
+                    <h3 class="footer-section-title">Quick Links</h3>
+                    <ul class="footer-links-list">
+                      <a href="index.html">
+                        <li class="footer-li1">
+                          <div class="footer-link"><span>Home</span></div>
+                        </li>
+                      </a>
+                      <li>
+                        <a href="rooms-booking.html">
+                          <div class="footer-footer-link2 footer-link">
+                            <span>Rooms &amp; Booking</span>
+                          </div>
+                        </a>
+                      </li>
+                      <a href="dining-lounge.html">
+                        <li class="footer-li3">
+                          <div class="footer-link">
+                            <span>Dining &amp; Lounge</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="menu.html">
+                        <li class="footer-li4">
+                          <div class="footer-link"><span>Menu</span></div>
+                        </li>
+                      </a>
+                      <a href="wellness.html">
+                        <li class="footer-li5">
+                          <div class="footer-link"><span>Wellness</span></div>
+                        </li>
+                      </a>
+                      <a href="experiences.html">
+                        <li class="footer-li6">
+                          <div class="footer-link">
+                            <span>Experiences</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="events-nightlife.html">
+                        <li class="footer-li7">
+                          <div class="footer-link">
+                            <span>Events &amp; Nightlife</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="contact.html">
+                        <li class="footer-li8">
+                          <div class="footer-link"><span>Contact</span></div>
+                        </li>
+                      </a>
+                    </ul>
+                  </div>
+                  <div class="footer-contact-section">
+                    <h3 class="footer-section-title">Get in Touch</h3>
+                    <ul class="footer-contact-list">
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="M17.97 9.304A8 8 0 0 0 2 10c0 4.69 4.887 9.562 7.022 11.468m12.356-4.842a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                              ></path>
+                              <circle r="3" cx="10" cy="10"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Location</span>
+                          <span class="footer-contact-value">
+                            Ibadan, Nigeria
+                          </span>
+                        </div>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </div>
+                        <a href="tel:+2348060648413">
+                          <div
+                            class="footer-footer-contact-content2 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">
+                              Phone &amp; WhatsApp
+                            </span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>+234 806 064 8413</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                              ></path>
+                              <rect
+                                x="2"
+                                y="4"
+                                rx="2"
+                                width="20"
+                                height="16"
+                              ></rect>
+                            </g>
+                          </svg>
+                        </div>
+                        <a
+                          href="mailto:bookings.oxygenorbis@gmail.com?subject=Enquiry"
+                        >
+                          <div
+                            class="footer-footer-contact-content3 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">Email</span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>bookings.oxygenorbis@gmail.com</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path d="M12 6v6l4 2"></path>
+                              <circle r="10" cx="12" cy="12"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Open Hours</span>
+                          <span class="footer-contact-value">
+                            24/7 for accommodation
+                          </span>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-newsletter-section">
+                    <h3 class="footer-section-title">Stay Updated</h3>
+                    <p class="footer-newsletter-description">
+                      Subscribe to our newsletter for exclusive offers and
+                      updates.
+                    </p>
+                    <form
+                      id="footer-newsletter-form"
+                      class="footer-newsletter-form"
+                    >
+                      <div class="footer-newsletter-input-wrapper">
+                        <input
+                          type="email"
+                          id="footer-newsletter-email"
+                          required="true"
+                          aria-label="Email address"
+                          placeholder="Enter your email"
+                          class="footer-newsletter-input"
+                        />
+                        <button
+                          type="submit"
+                          aria-label="Subscribe to newsletter"
+                          class="footer-newsletter-button"
+                        >
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                      <div
+                        id="footer-newsletter-status"
+                        class="footer-newsletter-status"
+                      ></div>
+                    </form>
+                  </div>
+                </div>
+                <div class="footer-bottom">
+                  <div class="footer-bottom-content">
+                    <p class="footer-copyright">
+                      © 2025 Oxygen Orbis Resort. All Rights Reserved.
+                    </p>
+                    <div class="footer-bottom-links">
+                      <a href="#privacy">
+                        <div class="footer-bottom-link">
+                          <span>Privacy Policy</span>
+                        </div>
+                      </a>
+                      <span class="footer-bottom-divider">•</span>
+                      <a href="#terms">
+                        <div class="footer-bottom-link">
+                          <span>Terms of Service</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                id="footer-scroll-top"
+                aria-label="Scroll to top"
+                class="footer-scroll-top"
+              >
+                <svg
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="m5 12l7-7l7 7m-7 7V5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </footer>
+          </div>
+        </footer-wrapper>
+      </div>
+    </div>
+  </body>
+</html>

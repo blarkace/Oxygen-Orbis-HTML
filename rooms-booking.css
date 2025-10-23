@@ -1,0 +1,235 @@
+.navigation-wrapper {
+  display: contents;
+}
+ 
+.navigation-container1 {
+  display: contents;
+}
+ 
+.navigation-container2 {
+  display: none;
+}
+ 
+.navigation-container3 {
+  display: contents;
+}
+ 
+.navigation-container4 {
+  display: none;
+}
+ 
+.navigation-container5 {
+  display: contents;
+}
+ 
+.navigation-navigationlink1 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink2 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink3 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink4 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink5 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink6 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationlink7 {
+  text-decoration: none;
+}
+ 
+.navigation-navigationtheme-icon1 {
+  color: var(--color-on-surface);
+  display: flex;
+  position: absolute;
+  transition: opacity 0.4s var(--animation-curve-primary),
+      transform 0.5s var(--animation-curve-primary),
+      rotate 0.5s var(--animation-curve-primary);
+  align-items: center;
+  justify-content: center;
+}
+ 
+.navigation-navigationtheme-icon2 {
+  color: var(--color-on-surface);
+  display: flex;
+  position: absolute;
+  transition: opacity 0.4s var(--animation-curve-primary),
+      transform 0.5s var(--animation-curve-primary),
+      rotate 0.5s var(--animation-curve-primary);
+  align-items: center;
+  justify-content: center;
+}
+ 
+.navigation-navigationmobile-icon1 {
+  color: var(--color-on-surface);
+  display: flex;
+  opacity: 1;
+  position: absolute;
+  transform: scale(1) rotate(0deg);
+  transition: opacity 0.3s var(--animation-curve-primary),
+      transform 0.4s var(--animation-curve-primary);
+  align-items: center;
+  justify-content: center;
+}
+ 
+.navigation-navigationmobile-icon2 {
+  color: var(--color-on-surface);
+  display: flex;
+  opacity: 0;
+  position: absolute;
+  transform: scale(0.8) rotate(90deg);
+  transition: opacity 0.3s var(--animation-curve-primary),
+      transform 0.4s var(--animation-curve-primary);
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-wrapper {
+  display: contents;
+}
+ 
+.footer-container1 {
+  display: contents;
+}
+ 
+.footer-container2 {
+  display: none;
+}
+ 
+.footer-container3 {
+  display: contents;
+}
+ 
+.footer-container4 {
+  display: none;
+}
+ 
+.footer-container5 {
+  display: contents;
+}
+ 
+.footer-footer-social-link1 {
+  text-decoration: none;
+}
+ 
+.footer-li1 {
+  text-decoration: none;
+}
+ 
+.footer-footer-link2 {
+  text-decoration: none;
+}
+ 
+.footer-li3 {
+  text-decoration: none;
+}
+ 
+.footer-li4 {
+  text-decoration: none;
+}
+ 
+.footer-li5 {
+  text-decoration: none;
+}
+ 
+.footer-li6 {
+  text-decoration: none;
+}
+ 
+.footer-li7 {
+  text-decoration: none;
+}
+ 
+.footer-li8 {
+  text-decoration: none;
+}
+ 
+.footer-footer-contact-content2 {
+  text-decoration: none;
+}
+ 
+.footer-footer-contact-content3 {
+  text-decoration: none;
+}
+
+.rooms-booking-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.rooms-booking-container2 {
+  display: none;
+}
+ 
+.rooms-booking-container3 {
+  display: contents;
+}
+ 
+.rooms-booking-container4 {
+  display: none;
+}
+ 
+.rooms-booking-container5 {
+  display: contents;
+}
+ 
+.rooms-booking-container6 {
+  display: none;
+}
+ 
+.rooms-booking-container7 {
+  display: contents;
+}
+ 
+.rooms-booking-room-preview-cardimage1 {
+  background-image: url('https://images.pexels.com/photos/11038192/pexels-photo-11038192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage2 {
+  background-image: url('https://images.pexels.com/photos/12277300/pexels-photo-12277300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage3 {
+  background-image: url('https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage4 {
+  background-image: url('https://images.pexels.com/photos/14547145/pexels-photo-14547145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage5 {
+  background-image: url('https://images.pexels.com/photos/18801079/pexels-photo-18801079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-inclusionscard-image {
+  background-image: url('https://images.pexels.com/photos/12277295/pexels-photo-12277295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-pricingfeatured-image {
+  background-image: url('https://images.pexels.com/photos/6394651/pexels-photo-6394651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+@media(max-width: 1600px) {
+  .rooms-booking-herocard-band {
+    width: 1381px;
+  }
+  .rooms-booking-availabilityinfo-card1 {
+    display: none;
+  }
+  .rooms-booking-availabilityinfo-card3 {
+    display: none;
+  }
+}

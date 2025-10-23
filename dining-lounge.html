@@ -1,0 +1,2296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Dining-Lounge - Oxygen Orbis</title>
+    <meta property="og:title" content="Dining-Lounge - Oxygen Orbis" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./dining-lounge.css" rel="stylesheet" />
+
+      <div class="dining-lounge-container10">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div id="" class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <style>
+                  [data-theme="light"] .navigation__theme-icon--sun {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  [data-theme="light"] .navigation__theme-icon--moon {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--sun {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(-180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--moon {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  @media (prefers-reduced-motion: reduce) {
+                  .navigation, .navigation__logo, .navigation__link, .navigation__link::before, .navigation__link::after, .navigation__theme-toggle, .navigation__mobile-toggle, .navigation__mobile-menu, .navigation__mobile-item, .navigation__mobile-link, .navigation__mobile-link::before {
+                    transition: none;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="navigation-container4">
+              <div class="navigation-container5">
+                <script defer="" data-name="navigation">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Initialize theme from localStorage or system preference
+                      const initTheme = () => {
+                        const storedTheme = localStorage.getItem("theme")
+                        const prefersDark = window.matchMedia(
+                          "(prefers-color-scheme: dark)"
+                        ).matches
+                        const theme = storedTheme || (prefersDark ? "dark" : "light")
+
+                        document.documentElement.setAttribute("data-theme", theme)
+                        applyTheme(theme)
+                      }
+
+                      // Apply theme by updating active CSS variables
+                      const applyTheme = (theme) => {
+                        const root = document.documentElement
+                        const suffix = theme === "dark" ? "-dark" : "-light"
+
+                        // Update all active color variables to point to theme-specific sources
+                        const colorVariables = [
+                          "color-primary",
+                          "color-secondary",
+                          "color-accent",
+                          "color-neutral",
+                          "color-surface",
+                          "color-on-surface",
+                          "color-on-surface-secondary",
+                          "color-on-primary",
+                          "color-surface-elevated",
+                          "color-on-secondary",
+                          "color-on-accent",
+                          "color-border",
+                          "color-outline",
+                          "color-overlay",
+                          "color-backplate",
+                          "color-scrim",
+                          "color-border-active",
+                          "color-outline-active",
+                        ]
+
+                        colorVariables.forEach((variable) => {
+                          const sourceVar = `var(--${variable}${suffix})`
+                          root.style.setProperty(`--${variable}`, sourceVar)
+                        })
+                      }
+
+                      // Theme toggle functionality
+                      const themeToggle = document.getElementById("themeToggle")
+
+                      themeToggle.addEventListener("click", () => {
+                        const currentTheme = document.documentElement.getAttribute("data-theme")
+                        const newTheme = currentTheme === "light" ? "dark" : "light"
+
+                        document.documentElement.setAttribute("data-theme", newTheme)
+                        localStorage.setItem("theme", newTheme)
+                        applyTheme(newTheme)
+                      })
+
+                      // Mobile menu toggle functionality
+                      const mobileToggle = document.getElementById("mobileToggle")
+                      const mobileMenu = document.getElementById("mobileMenu")
+                      const body = document.body
+
+                      mobileToggle.addEventListener("click", () => {
+                        const isExpanded = mobileToggle.getAttribute("aria-expanded") === "true"
+
+                        mobileToggle.setAttribute("aria-expanded", !isExpanded)
+                        mobileMenu.classList.toggle("navigation__mobile-menu--active")
+
+                        // Prevent body scroll when menu is open
+                        if (!isExpanded) {
+                          body.style.overflow = "hidden"
+                        } else {
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Close mobile menu when clicking on a link
+                      const mobileLinks = document.querySelectorAll(".navigation__mobile-link")
+                      mobileLinks.forEach((link) => {
+                        link.addEventListener("click", () => {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        })
+                      })
+
+                      // Close mobile menu when clicking outside
+                      mobileMenu.addEventListener("click", (e) => {
+                        if (e.target === mobileMenu) {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Scroll behavior for navigation background
+                      const navigation = document.getElementById("navigation")
+                      let lastScroll = 0
+
+                      const handleScroll = () => {
+                        const currentScroll = window.pageYOffset
+
+                        if (currentScroll > 50) {
+                          navigation.classList.add("navigation--scrolled")
+                        } else {
+                          navigation.classList.remove("navigation--scrolled")
+                        }
+
+                        lastScroll = currentScroll
+                      }
+
+                      // Throttle scroll event for performance
+                      let scrollTimeout
+                      window.addEventListener("scroll", () => {
+                        if (!scrollTimeout) {
+                          scrollTimeout = setTimeout(() => {
+                            handleScroll()
+                            scrollTimeout = null
+                          }, 10)
+                        }
+                      })
+
+                      // Initialize theme on page load
+                      initTheme()
+
+                      // Handle initial scroll state
+                      handleScroll()
+
+                      // Listen for system theme changes
+                      window
+                        .matchMedia("(prefers-color-scheme: dark)")
+                        .addEventListener("change", (e) => {
+                          if (!localStorage.getItem("theme")) {
+                            const newTheme = e.matches ? "dark" : "light"
+                            document.documentElement.setAttribute("data-theme", newTheme)
+                            applyTheme(newTheme)
+                          }
+                        })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <nav id="navigation" class="navigation">
+              <div class="navigation__container">
+                <a href="index.html">
+                  <div
+                    aria-label="Oxygen Orbis Resort Homepage"
+                    class="navigation__logo"
+                  >
+                    <span class="navigation__logo-text">Oxygen Orbis</span>
+                    <span class="navigation__logo-tagline">Resort</span>
+                  </div>
+                </a>
+                <ul id="navigationMenu" class="navigation__menu">
+                  <li class="navigation__item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation-navigationlink1 navigation__link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation-navigationlink2 navigation__link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="menu.html">
+                      <div class="navigation-navigationlink3 navigation__link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="wellness.html">
+                      <div class="navigation-navigationlink4 navigation__link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="experiences.html">
+                      <div class="navigation-navigationlink5 navigation__link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation-navigationlink6 navigation__link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="contact.html">
+                      <div class="navigation-navigationlink7 navigation__link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="navigation__actions">
+                  <button
+                    id="themeToggle"
+                    aria-label="Toggle dark mode"
+                    class="navigation__theme-toggle"
+                  >
+                    <span
+                      class="navigation-navigationtheme-icon1 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <circle r="4" cx="12" cy="12"></circle>
+                          <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                          ></path>
+                        </g>
+                      </svg>
+                    </span>
+                    <span
+                      class="navigation-navigationtheme-icon2 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                  <button
+                    id="mobileToggle"
+                    aria-label="Toggle mobile menu"
+                    aria-expanded="false"
+                    class="navigation__mobile-toggle"
+                  >
+                    <span class="navigation-navigationmobile-icon1">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M4 5h16M4 12h16M4 19h16"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span class="navigation-navigationmobile-icon2">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M18 6L6 18M6 6l12 12"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <div id="mobileMenu" class="navigation__mobile-menu">
+                <ul class="navigation__mobile-list">
+                  <li class="navigation__mobile-item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation__mobile-link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation__mobile-link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="menu.html">
+                      <div class="navigation__mobile-link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="wellness.html">
+                      <div class="navigation__mobile-link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="experiences.html">
+                      <div class="navigation__mobile-link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation__mobile-link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="contact.html">
+                      <div class="navigation__mobile-link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="dining-lounge-container11">
+          <div class="dining-lounge-container12">
+            <style>
+                      @keyframes hero-panel-reveal {from {opacity: 0;
+              transform: translateY(8px);}}@keyframes hero-text-fade {from {opacity: 0;
+              transform: translateY(8px);}}@keyframes hero-cta-slide {from {opacity: 0;
+              transform: translateY(6px);}}@keyframes hero-image-scale {from {opacity: 0;
+              transform: scale(0.95);}}
+            </style>
+          </div>
+        </div>
+        <div class="dining-lounge-container13">
+          <div class="dining-lounge-container14">
+            <style>
+              #hero {
+                position: relative;
+                display: grid;
+                place-items: center;
+                min-height: 100vh;
+                padding: var(--spacing-4xl);
+                overflow: hidden;
+              }
+              #hero-video {
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                z-index: 1;
+              }
+              @media (max-width: 767px) {
+              #hero {
+                padding: var(--spacing-2xl) var(--spacing-md);
+              }
+              }
+              #ambience {
+                padding: var(--section-gap) var(--spacing-2xl);
+                background: var(--color-surface);
+              }
+              @media (max-width: 767px) {
+              #ambience {
+                padding: var(--spacing-3xl) var(--spacing-md);
+              }
+              }
+              #menus {
+                padding: var(--section-gap) var(--spacing-2xl);
+                background: var(--color-backplate);
+              }
+              @media (max-width: 767px) {
+              #menus {
+                padding: var(--spacing-3xl) var(--spacing-md);
+              }
+              }
+              #reserve {
+                padding: var(--section-gap) var(--spacing-2xl);
+                background: var(--color-surface);
+              }
+              @media (max-width: 767px) {
+              #reserve {
+                padding: var(--spacing-3xl) var(--spacing-md);
+              }
+              }
+              #signature-dishes {
+                padding: var(--section-gap) var(--spacing-2xl);
+                background: var(--color-backplate);
+              }
+              @media (max-width: 767px) {
+              #signature-dishes {
+                padding: var(--spacing-3xl) var(--spacing-md);
+              }
+              }
+              #castle-rock {
+                padding: var(--section-gap) var(--spacing-2xl);
+                background: var(--color-surface);
+              }
+              @media (max-width: 767px) {
+              #castle-rock {
+                padding: var(--spacing-3xl) var(--spacing-md);
+              }
+              }
+              @media (prefers-reduced-motion: reduce) {
+              *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+              }
+              .ambience-media img, .menu-card-media img, .signature-card-media img {
+                transform: none !important;
+              }
+              }
+            </style>
+          </div>
+        </div>
+        <div class="dining-lounge-container15">
+          <div class="dining-lounge-container16">
+            <script defer="" data-name="dining-lounge-interactions">
+              document.addEventListener('DOMContentLoaded', function() {
+                (function(){
+                  // Parallax effect for ambience media
+                  const ambienceImg = document.getElementById("ambience-img")
+                  if (ambienceImg) {
+                    let ticking = false
+                    window.addEventListener("scroll", () => {
+                      if (!ticking) {
+                        window.requestAnimationFrame(() => {
+                          const rect = ambienceImg.getBoundingClientRect()
+                          const scrolled = window.pageYOffset
+                          const rate = scrolled * 0.03
+                          if (rect.top < window.innerHeight && rect.bottom > 0) {
+                            ambienceImg.style.transform = `translateY(${rate}px)`
+                          }
+                          ticking = false
+                        })
+                        ticking = true
+                      }
+                    })
+                  }
+
+                  // Venue tabs functionality
+                  const venueTabs = document.querySelectorAll(".venue-tab")
+                  const venueImage = document.getElementById("venue-image")
+                  const venueImages = {
+                    macfoster:
+                      "https://images.pexels.com/photos/17240968/pexels-photo-17240968.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                    castle:
+                      "https://images.pexels.com/photos/18408870/pexels-photo-18408870.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                  }
+
+                  venueTabs.forEach((tab) => {
+                    tab.addEventListener("click", () => {
+                      venueTabs.forEach((t) => {
+                        t.classList.remove("active")
+                        t.setAttribute("aria-selected", "false")
+                      })
+                      tab.classList.add("active")
+                      tab.setAttribute("aria-selected", "true")
+
+                      const venue = tab.id.includes("macfoster") ? "macfoster" : "castle"
+                      if (venueImage) {
+                        venueImage.style.opacity = "0"
+                        setTimeout(() => {
+                          venueImage.src = venueImages[venue]
+                          venueImage.style.opacity = "1"
+                        }, 150)
+                      }
+                    })
+                  })
+
+                  // Castle Rock day/night toggle
+                  const timeBtns = document.querySelectorAll(".time-btn")
+                  const dayImage = document.getElementById("castle-day")
+                  const nightImage = document.getElementById("castle-night")
+
+                  timeBtns.forEach((btn) => {
+                    btn.addEventListener("click", () => {
+                      const timeMode = btn.getAttribute("data-time")
+
+                      timeBtns.forEach((b) => {
+                        b.classList.remove("active")
+                      })
+                      btn.classList.add("active")
+
+                      if (timeMode === "night") {
+                        nightImage.classList.add("active")
+                      } else {
+                        nightImage.classList.remove("active")
+                      }
+                    })
+                  })
+
+                  // Form validation
+                  const reserveForm = document.querySelector(".reservation-form")
+                  if (reserveForm) {
+                    reserveForm.addEventListener("submit", (e) => {
+                      e.preventDefault()
+
+                      const formData = new FormData(reserveForm)
+                      const data = Object.fromEntries(formData.entries())
+
+                      console.log("Reservation submitted:", data)
+                      alert(
+                        "Thank you for your reservation! Our concierge team will confirm within 30 minutes."
+                      )
+
+                      reserveForm.reset()
+                    })
+                  }
+
+                  // Scroll-triggered animations
+                  const observerOptions = {
+                    root: null,
+                    rootMargin: "0px",
+                    threshold: 0.1,
+                  }
+
+                  const fadeElements = document.querySelectorAll(
+                    ".signature-card, .cocktail-item, .menu-card"
+                  )
+
+                  const fadeObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                      if (entry.isIntersecting) {
+                        entry.target.style.opacity = "0"
+                        entry.target.style.transform = "translateY(20px)"
+
+                        setTimeout(() => {
+                          entry.target.style.transition = `opacity ${getComputedStyle(
+                            document.documentElement
+                          ).getPropertyValue(
+                            "--animation-duration-slow"
+                          )}, transform ${getComputedStyle(
+                            document.documentElement
+                          ).getPropertyValue("--animation-duration-slow")} ${getComputedStyle(
+                            document.documentElement
+                          ).getPropertyValue("--animation-curve-primary")}`
+                          entry.target.style.opacity = "1"
+                          entry.target.style.transform = "translateY(0)"
+                        }, 50)
+
+                        fadeObserver.unobserve(entry.target)
+                      }
+                    })
+                  }, observerOptions)
+
+                  fadeElements.forEach((el) => fadeObserver.observe(el))
+                })()
+              });
+            </script>
+          </div>
+        </div>
+        <section id="hero" aria-labelledby="hero-title">
+          <video
+            id="hero-video"
+            src="https://videos.pexels.com/video-files/15921995/15921995-hd_1280_720_25fps.mp4"
+            loop="true"
+            muted="true"
+            autoplay="true"
+            playsinline="true"
+          ></video>
+          <div class="hero-scrim"></div>
+          <div class="hero-panel">
+            <div class="hero-content">
+              <h1 id="hero-title" class="hero-title">
+                Macfoster Fine Dining &amp; Castle Rock Lounge
+              </h1>
+              <p class="hero-subtitle">Culinary Theatre in Every Moment</p>
+              <p class="hero-description">
+                An immersive introduction to Ibadan's most refined dining
+                destinations: Macfoster's artful tasting menus and Castle Rock's
+                transformative lounge experience. Expect meticulous plating,
+                curated wine pairings, and an atmosphere that shifts from serene
+                sophistication to electrifying nightlife.
+              </p>
+              <div class="hero-cta-group">
+                <a
+                  href="menu.html"
+                  aria-label="View our curated menus"
+                  class="dining-lounge-btn10 btn-primary btn"
+                >
+                  View Menus
+                </a>
+                <a
+                  href="tel:+2348060648413"
+                  aria-label="Reserve your table now"
+                  class="dining-lounge-btn11 btn-secondary btn"
+                >
+                  Reserve a Table
+                </a>
+              </div>
+            </div>
+            <div class="hero-image">
+              <img
+                alt="Elegant dining scene with gourmet meal and wine"
+                src="https://images.pexels.com/photos/2566037/pexels-photo-2566037.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+              />
+              <div class="hero-badge">
+                <svg
+                  width="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="20"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+                <span>Luxury Dining</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="ambience" aria-labelledby="ambience-title">
+          <div class="ambience-container">
+            <div class="ambience-media">
+              <img
+                id="ambience-img"
+                alt="Luxurious restaurant interior with ambient lighting"
+                src="https://images.pexels.com/photos/17109123/pexels-photo-17109123.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+              />
+              <div class="ambience-overlay"></div>
+              <div class="ambience-caption">
+                <svg
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20m14-7V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+                <span>Refined Ambience</span>
+              </div>
+            </div>
+            <div class="ambience-copy">
+              <h2 id="ambience-title" class="section-title">
+                Ambience &amp; Atmosphere
+              </h2>
+              <p class="ambience-lead">
+                Step into a curated realm of refined calm — where soft amber
+                lighting, handcrafted table settings, and sweeping views compose
+                an intimate stage for every meal.
+              </p>
+              <div class="ambience-details">
+                <p>
+                  Macfoster's dining room balances cinematic space with personal
+                  warmth: high ceilings, plush seating, and muted wine-toned
+                  drapery create pockets of privacy while retaining a gracious,
+                  social flow.
+                </p>
+                <p>
+                  Ambient sound design and dimmable pendants sculpt each moment;
+                  servers move like attentive hosts, allowing conversation and
+                  cuisine to take center stage.
+                </p>
+                <p>
+                  The Castle Rock Lounge offers a layered atmosphere: sunlit
+                  afternoons with relaxed jazz and signature cocktails, then a
+                  velvet-toned transformation at night — low light, luminous
+                  accents, and a pulsing energy that remains effortlessly
+                  sophisticated.
+                </p>
+              </div>
+              <div class="ambience-cta-group">
+                <button aria-label="Reserve your table" class="btn-primary btn">
+                  Reserve a Table
+                </button>
+                <button aria-label="View our menus" class="btn-outline btn">
+                  View Menus
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="menus" aria-labelledby="menus-title">
+          <div class="menus-wrapper">
+            <div class="menus-header">
+              <h2 id="menus-title" class="section-title">View Menus</h2>
+              <p class="section-subtitle">
+                Explore our curated menus — two distinct expressions of taste
+                and atmosphere crafted for memorable dining.
+              </p>
+            </div>
+            <div class="menus-grid">
+              <article
+                role="region"
+                aria-labelledby="macfoster-menu"
+                class="menu-card"
+              >
+                <div class="menu-card-media">
+                  <img
+                    alt="Gourmet lamb chops with vibrant garnish"
+                    src="https://images.pexels.com/photos/13304044/pexels-photo-13304044.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="menu-card-overlay"></div>
+                </div>
+                <div class="menu-card-content">
+                  <div class="menu-icon">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3 id="macfoster-menu">Macfoster Fine Dining Menu</h3>
+                  <p class="menu-description">
+                    A seasonal, chef-led tasting menu focused on refined
+                    techniques and locally sourced produce. Expect artful
+                    starters, premium mains, and a selective wine list curated
+                    to complement each course.
+                  </p>
+                  <div class="menu-highlights">
+                    <h4>Signature Highlights</h4>
+                    <ul>
+                      <li><span>Slow-braised Lamb Duo with port jus</span></li>
+                      <li>
+                        <span>
+                          Seared Atlantic Barramundi with citrus beurre blanc
+                        </span>
+                      </li>
+                      <li><span>Truffle-infused Mushroom Risotto</span></li>
+                      <li><span>Decadent Chocolate Terrine</span></li>
+                    </ul>
+                  </div>
+                  <button
+                    aria-label="Download Macfoster Fine Dining Menu PDF"
+                    class="btn-primary menu-cta btn"
+                  >
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                        ></path>
+                        <path d="m7 10l5 5l5-5"></path>
+                      </g>
+                    </svg>
+                    <span>Download PDF</span>
+                  </button>
+                </div>
+              </article>
+              <div class="menu-preview-column">
+                <div class="preview-card">
+                  <img
+                    alt="Cooked scallops on creamy puree"
+                    src="https://images.pexels.com/photos/9201245/pexels-photo-9201245.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="preview-overlay"></div>
+                  <span class="preview-label">Chef's Specials</span>
+                </div>
+                <div class="preview-card">
+                  <img
+                    alt="Italian pasta with cherry tomatoes and wine"
+                    src="https://images.pexels.com/photos/983587/pexels-photo-983587.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="preview-overlay"></div>
+                  <span class="preview-label">Wine Pairings</span>
+                </div>
+                <div class="preview-card">
+                  <img
+                    alt="Gourmet beetroot carpaccio"
+                    src="https://images.pexels.com/photos/18229213/pexels-photo-18229213.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="preview-overlay"></div>
+                  <span class="preview-label">Seasonal Plates</span>
+                </div>
+              </div>
+              <article
+                role="region"
+                aria-labelledby="castle-menu"
+                class="menu-card"
+              >
+                <div class="menu-card-media">
+                  <img
+                    alt="Fried chicken bites with sesame seeds"
+                    src="https://images.pexels.com/photos/27758756/pexels-photo-27758756.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="menu-card-overlay"></div>
+                </div>
+                <div class="menu-card-content">
+                  <div class="menu-icon">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M9 18V5l12-2v13"></path>
+                        <circle r="3" cx="6" cy="18"></circle>
+                        <circle r="3" cx="18" cy="16"></circle>
+                      </g>
+                    </svg>
+                  </div>
+                  <h3 id="castle-menu">Castle Rock Lounge Menu</h3>
+                  <p class="menu-description">
+                    Daytime lounge bites and late-night cocktails that evolve
+                    with the mood. Light share plates, craft cocktails, premium
+                    spirits, and a dedicated DJ-curated drinks list for the
+                    after-dark scene.
+                  </p>
+                  <div class="menu-highlights">
+                    <h4>Lounge Favorites</h4>
+                    <ul>
+                      <li><span>Citrus-cured Tuna Crostini</span></li>
+                      <li><span>O2 Smash Burger Sliders</span></li>
+                      <li><span>House-spiced Chicken Skewers</span></li>
+                      <li><span>Burnt Orange Old Fashioned</span></li>
+                    </ul>
+                  </div>
+                  <button
+                    aria-label="Download Castle Rock Lounge Menu PDF"
+                    class="btn-primary menu-cta btn"
+                  >
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                        ></path>
+                        <path d="m7 10l5 5l5-5"></path>
+                      </g>
+                    </svg>
+                    <span>Download PDF</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section id="reserve" aria-labelledby="reserve-title">
+          <div class="reserve-panel">
+            <div class="reserve-form-column">
+              <h2 id="reserve-title" class="section-title">Reserve a Table</h2>
+              <p class="reserve-intro">
+                Experience an evening of refined flavours and effortless
+                hospitality. Reserve your table at Macfoster Fine Dining or
+                secure a spot at Castle Rock Lounge.
+              </p>
+              <form
+                aria-label="Table reservation form"
+                class="reservation-form"
+              >
+                <div class="form-row">
+                  <div class="form-group full-width">
+                    <label for="venue-select">Select Venue</label>
+                    <div
+                      role="tablist"
+                      aria-label="Venue selection"
+                      class="venue-tabs"
+                    >
+                      <button
+                        id="macfoster-tab"
+                        role="tab"
+                        type="button"
+                        aria-controls="macfoster-panel"
+                        aria-selected="true"
+                        class="venue-tab active"
+                      >
+                        Macfoster Fine Dining
+                      </button>
+                      <button
+                        id="castle-tab"
+                        role="tab"
+                        type="button"
+                        aria-controls="castle-panel"
+                        aria-selected="false"
+                        class="venue-tab"
+                      >
+                        Castle Rock Lounge
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="reservation-date">
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M8 2v4m8-4v4"></path>
+                          <rect
+                            x="3"
+                            y="4"
+                            rx="2"
+                            width="18"
+                            height="18"
+                          ></rect>
+                          <path d="M3 10h18"></path>
+                        </g>
+                      </svg>
+                      <span>Date</span>
+                    </label>
+                    <input
+                      type="date"
+                      id="reservation-date"
+                      name="date"
+                      required="true"
+                      aria-required="true"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="reservation-time">
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M12 6v6l4 2"></path>
+                          <circle r="10" cx="12" cy="12"></circle>
+                        </g>
+                      </svg>
+                      <span>Time</span>
+                    </label>
+                    <input
+                      type="time"
+                      id="reservation-time"
+                      name="time"
+                      required="true"
+                      aria-required="true"
+                    />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="guest-count">
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"
+                          ></path>
+                          <circle r="4" cx="9" cy="7"></circle>
+                        </g>
+                      </svg>
+                      <span>Guests</span>
+                    </label>
+                    <select
+                      id="guest-count"
+                      name="guests"
+                      required="true"
+                      aria-required="true"
+                    >
+                      <option value="true">Select</option>
+                      <option value="1">1 Guest</option>
+                      <option value="2">2 Guests</option>
+                      <option value="3">3 Guests</option>
+                      <option value="4">4 Guests</option>
+                      <option value="5">5 Guests</option>
+                      <option value="6">6 Guests</option>
+                      <option value="7-10">7-10 Guests</option>
+                      <option value="10+">10+ Guests</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="guest-name">Name</label>
+                    <input
+                      type="text"
+                      id="guest-name"
+                      name="true"
+                      required="true"
+                      placeholder="Full Name"
+                      aria-required="true"
+                    />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="guest-phone">
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>Phone</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="guest-phone"
+                      name="phone"
+                      required="true"
+                      placeholder="+234 806 064 8413"
+                      aria-required="true"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="guest-email">
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            x="2"
+                            y="4"
+                            rx="2"
+                            width="20"
+                            height="16"
+                          ></rect>
+                        </g>
+                      </svg>
+                      <span>Email</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="guest-email"
+                      name="email"
+                      required="true"
+                      placeholder="your@email.com"
+                      aria-required="true"
+                    />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group full-width">
+                    <label for="special-requests">Special Requests</label>
+                    <textarea
+                      id="special-requests"
+                      name="requests"
+                      rows="3"
+                      placeholder="Dietary needs, seating preference, celebrations..."
+                    ></textarea>
+                  </div>
+                </div>
+                <button
+                  type="submit"
+                  class="btn-primary reserve-submit btn-lg btn"
+                >
+                  Confirm Reservation
+                </button>
+                <div class="whatsapp-quick-reserve">
+                  <span>Or reserve instantly via WhatsApp</span>
+                  <a
+                    href="https://wa.me/2348060648413"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      aria-label="Reserve via WhatsApp"
+                      class="btn-accent btn"
+                    >
+                      <svg
+                        width="18"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="18"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                      <span>WhatsApp Reserve</span>
+                    </div>
+                  </a>
+                </div>
+              </form>
+            </div>
+            <div class="reserve-support-column">
+              <div class="venue-visual">
+                <img
+                  id="venue-image"
+                  alt="Elegantly decorated restaurant tables"
+                  src="https://images.pexels.com/photos/17240968/pexels-photo-17240968.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                />
+                <div class="venue-overlay"></div>
+              </div>
+              <div class="reservation-notice">
+                <h3>Reservation Notice</h3>
+                <p>
+                  A member of our concierge team will confirm availability
+                  within 30 minutes. For parties of 10+, private dining, or
+                  event enquiries, please contact our events desk directly.
+                </p>
+              </div>
+              <div class="contact-details">
+                <a href="tel:+2348060648413">
+                  <div class="contact-link">
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>+234 806 064 8413</span>
+                  </div>
+                </a>
+                <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                  <div class="contact-link">
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                        ></path>
+                        <rect x="2" y="4" rx="2" width="20" height="16"></rect>
+                      </g>
+                    </svg>
+                    <span>bookings.oxygenorbis@gmail.com</span>
+                  </div>
+                </a>
+              </div>
+              <div class="privacy-notice">
+                <p>
+                  Your reservation details are used solely for booking and
+                  service delivery.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="signature-dishes" aria-labelledby="signature-title">
+          <div class="signature-wrapper">
+            <div class="signature-hero">
+              <div class="signature-hero-media">
+                <img
+                  alt="Gourmet meat and vegetable dish"
+                  src="https://images.pexels.com/photos/15597769/pexels-photo-15597769.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                />
+                <div class="signature-hero-overlay"></div>
+              </div>
+              <div class="signature-hero-content">
+                <h2 id="signature-title" class="section-title">
+                  Signature Dishes &amp; Wines
+                </h2>
+                <p class="section-subtitle">
+                  An exclusive selection crafted for discerning palates —
+                  seasonal tasting plates, precision-driven pairings, and
+                  cocktails designed to elevate every course.
+                </p>
+                <p class="signature-tagline">
+                  Each dish is plated with sculptural elegance; every wine is
+                  chosen to accentuate texture, aroma, and the moment.
+                </p>
+              </div>
+            </div>
+            <div class="signature-grid">
+              <article class="signature-card">
+                <div class="signature-card-media">
+                  <img
+                    alt="Grilled lamb chops with garnish"
+                    src="https://images.pexels.com/photos/13304044/pexels-photo-13304044.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="signature-card-overlay"></div>
+                </div>
+                <div class="signature-card-content">
+                  <h3>Seared Guinea Fowl</h3>
+                  <p>
+                    Burnt-orange gastrique, charred baby fennel, and almond
+                    sable — a harmonious balance of savory, citrus warmth, and
+                    crisp texture.
+                  </p>
+                  <div class="signature-pairing">
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pairs with Pinot Noir</span>
+                  </div>
+                </div>
+              </article>
+              <article class="signature-card">
+                <div class="signature-card-media">
+                  <img
+                    alt="Grilled fish with vegetables"
+                    src="https://images.pexels.com/photos/19239119/pexels-photo-19239119.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="signature-card-overlay"></div>
+                </div>
+                <div class="signature-card-content">
+                  <h3>Pan-Roasted Barracuda</h3>
+                  <p>
+                    Coconut dashi, turmeric oil, and micro-herb salad — coastal
+                    clarity with refined spice notes.
+                  </p>
+                  <div class="signature-pairing">
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pairs with Chardonnay Reserve</span>
+                  </div>
+                </div>
+              </article>
+              <article class="signature-card">
+                <div class="signature-card-media">
+                  <img
+                    alt="Chicken in sauce with red peppers"
+                    src="https://images.pexels.com/photos/15597768/pexels-photo-15597768.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  />
+                  <div class="signature-card-overlay"></div>
+                </div>
+                <div class="signature-card-content">
+                  <h3>Slow-Braised Beef Short Rib</h3>
+                  <p>
+                    Red-wine reduction, smoked root purée, and seasonal greens —
+                    deep, luxurious comfort with lifted acidity.
+                  </p>
+                  <div class="signature-pairing">
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Pairs with Cabernet Franc</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="signature-cocktails">
+              <h3>Cocktails &amp; Signature Drinks</h3>
+              <div class="cocktails-grid">
+                <div class="cocktail-item">
+                  <div class="cocktail-icon">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h4>O2 Old Fashioned</h4>
+                  <p>Barrel-aged bitters, smoked orange, clarity ice</p>
+                </div>
+                <div class="cocktail-item">
+                  <div class="cocktail-icon">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h4>Ibadan Sunset</h4>
+                  <p>Hibiscus, passionfruit, sparkling prosecco</p>
+                </div>
+                <div class="cocktail-item">
+                  <div class="cocktail-icon">
+                    <svg
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M8 22h8M7 10h10m-5 5v7m0-7a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h4>Tea Garden Martini</h4>
+                  <p>Earl Grey vodka, lavender foam, lemon oil</p>
+                </div>
+              </div>
+            </div>
+            <div class="signature-cta">
+              <button class="btn-primary btn">View Full Menus</button>
+              <button class="btn-secondary btn">Reserve a Table</button>
+            </div>
+          </div>
+        </section>
+        <section id="castle-rock" aria-labelledby="castle-title">
+          <div class="castle-section">
+            <div class="castle-media">
+              <img
+                id="castle-day"
+                alt="Sophisticated nightclub interior"
+                src="https://images.pexels.com/photos/18408870/pexels-photo-18408870.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                class="castle-image day-image"
+              />
+              <img
+                id="castle-night"
+                alt="Elegant lounge bar with seating"
+                src="https://images.pexels.com/photos/5863513/pexels-photo-5863513.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                class="castle-image night-image"
+              />
+              <div class="castle-overlay"></div>
+              <div class="time-indicator">
+                <div class="time-toggle">
+                  <button
+                    type="button"
+                    data-time="day"
+                    aria-label="View day atmosphere"
+                    class="active time-btn"
+                  >
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <circle r="4" cx="12" cy="12"></circle>
+                        <path
+                          d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                        ></path>
+                      </g>
+                    </svg>
+                    <span>Day</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-time="night"
+                    aria-label="View night atmosphere"
+                    class="time-btn"
+                  >
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Night</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="castle-copy">
+              <h2 id="castle-title" class="section-title">
+                Castle Rock Lounge — Day &amp; Night
+              </h2>
+              <p class="castle-lead">
+                By day, Castle Rock is a refined lounge: sunlit alcoves, plush
+                leather seating, curated cocktails, and a calm soundtrack that
+                invites slow conversations and business meetings.
+              </p>
+              <p class="castle-description">
+                As dusk falls, the space transforms into an exclusive
+                nightclub—immersive lighting, a raised DJ booth, and a pulse
+                that draws Ibadan's stylish crowd. Expect handpicked DJs, live
+                mixes, and themed evenings that elevate late-night energy
+                without sacrificing elegance.
+              </p>
+              <div class="castle-features">
+                <div class="feature-item">
+                  <svg
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle r="4" cx="12" cy="12"></circle>
+                      <path
+                        d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                      ></path>
+                    </g>
+                  </svg>
+                  <div>
+                    <h4>Daytime Experience</h4>
+                    <p>Relaxed lounge, signature mocktails, poolside views</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <svg
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <div>
+                    <h4>Nighttime Energy</h4>
+                    <p>
+                      Live DJs, immersive lighting, curated club programming
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <button class="castle-cta btn-primary btn">
+                Reserve VIP Table
+              </button>
+            </div>
+            <div class="castle-teasers">
+              <div class="events-teaser">
+                <h3>Upcoming Events</h3>
+                <ul aria-label="Upcoming events">
+                  <li>
+                    <span class="event-day">Friday</span>
+                    <span class="event-name">10 PM Club Opening</span>
+                  </li>
+                  <li>
+                    <span class="event-day">Sunday</span>
+                    <span class="event-name">DJ Takeover Night</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="vip-service">
+                <h3>VIP &amp; Bottle Service</h3>
+                <p>
+                  Reserve an intimate corner with bespoke bottle service and
+                  personalized playlists.
+                </p>
+                <button class="btn-sm btn-outline btn">Learn More</button>
+              </div>
+              <div class="service-badges">
+                <div class="badge-item">
+                  <svg
+                    width="20"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <span>Premium Service</span>
+                </div>
+                <div class="badge-item">
+                  <svg
+                    width="20"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="20"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M9 18V5l12-2v13"></path>
+                      <circle r="3" cx="6" cy="18"></circle>
+                      <circle r="3" cx="18" cy="16"></circle>
+                    </g>
+                  </svg>
+                  <span>Live DJs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container1">
+            <div class="footer-container2">
+              <div class="footer-container3">
+                <style>
+                  @media (prefers-reduced-motion: reduce) {
+                  .footer-luxury * {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="footer-container4">
+              <div class="footer-container5">
+                <script defer="" data-name="footer-oxygen-orbis">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Newsletter Form Handling
+                      const newsletterForm = document.getElementById("footer-newsletter-form")
+                      const newsletterStatus = document.getElementById("footer-newsletter-status")
+
+                      if (newsletterForm && newsletterStatus) {
+                        newsletterForm.addEventListener("submit", function (e) {
+                          e.preventDefault()
+
+                          const emailInput = document.getElementById("footer-newsletter-email")
+                          const email = emailInput.value.trim()
+
+                          // Simple email validation
+                          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+                          if (emailRegex.test(email)) {
+                            newsletterStatus.textContent = "Thank you for subscribing!"
+                            newsletterStatus.className = "footer-newsletter-status success"
+                            emailInput.value = ""
+
+                            // Clear message after 5 seconds
+                            setTimeout(function () {
+                              newsletterStatus.textContent = ""
+                              newsletterStatus.className = "footer-newsletter-status"
+                            }, 5000)
+                          } else {
+                            newsletterStatus.textContent = "Please enter a valid email address."
+                            newsletterStatus.className = "footer-newsletter-status error"
+                          }
+                        })
+                      }
+
+                      // Scroll to Top Button
+                      const scrollTopButton = document.getElementById("footer-scroll-top")
+
+                      if (scrollTopButton) {
+                        // Show/hide button based on scroll position
+                        window.addEventListener("scroll", function () {
+                          if (window.scrollY > 500) {
+                            scrollTopButton.classList.add("visible")
+                          } else {
+                            scrollTopButton.classList.remove("visible")
+                          }
+                        })
+
+                        // Scroll to top smoothly
+                        scrollTopButton.addEventListener("click", function () {
+                          window.scrollTo({
+                            top: 0,
+                            behavior: "smooth",
+                          })
+                        })
+                      }
+
+                      // Animate elements on scroll
+                      const observerOptions = {
+                        threshold: 0.1,
+                        rootMargin: "0px 0px -50px 0px",
+                      }
+
+                      const observer = new IntersectionObserver(function (entries) {
+                        entries.forEach(function (entry) {
+                          if (entry.isIntersecting) {
+                            entry.target.style.opacity = "1"
+                            entry.target.style.transform = "translateY(0)"
+                          }
+                        })
+                      }, observerOptions)
+
+                      // Observe footer sections
+                      const footerSections = document.querySelectorAll(
+                        ".footer-brand-section, .footer-links-section, .footer-contact-section, .footer-newsletter-section"
+                      )
+                      footerSections.forEach(function (section) {
+                        section.style.opacity = "0"
+                        section.style.transform = "translateY(2rem)"
+                        section.style.transition = "opacity 0.8s ease-out, transform 0.8s ease-out"
+                        observer.observe(section)
+                      })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <footer id="footer-oxygen-orbis" class="footer-luxury">
+              <div class="footer-decorative-overlay"></div>
+              <div class="footer-container">
+                <div class="footer-content">
+                  <div class="footer-brand-section">
+                    <div class="footer-logo-wrapper">
+                      <h2 class="footer-logo-text">Oxygen Orbis Resort</h2>
+                      <div class="footer-logo-accent"></div>
+                    </div>
+                    <p class="footer-tagline">Luxury. Leisure. Lifestyle.</p>
+                    <p class="footer-description">
+                      Experience world-class hospitality in the heart of Ibadan,
+                      where every moment is crafted for your comfort and every
+                      detail speaks of elegance.
+                    </p>
+                    <div class="footer-social-section">
+                      <h3 class="footer-social-title">Connect With Us</h3>
+                      <div class="footer-social-links">
+                        <a
+                          href="https://www.instagram.com/oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Instagram"
+                            class="footer-footer-social-link1 footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              >
+                                <rect
+                                  x="2"
+                                  y="2"
+                                  rx="5"
+                                  ry="5"
+                                  width="20"
+                                  height="20"
+                                ></rect>
+                                <path
+                                  d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"
+                                ></path>
+                              </g>
+                            </svg>
+                            <span>Instagram</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Facebook"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>Facebook</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://tiktok.com/@oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on TikTok"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M12 2v20m0-20a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.5V18a6 6 0 1 1-6-6c.34 0 .68.03 1 .09"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>TikTok</span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="footer-links-section">
+                    <h3 class="footer-section-title">Quick Links</h3>
+                    <ul class="footer-links-list">
+                      <a href="index.html">
+                        <li class="footer-li1">
+                          <div class="footer-link"><span>Home</span></div>
+                        </li>
+                      </a>
+                      <li>
+                        <a href="rooms-booking.html">
+                          <div class="footer-footer-link2 footer-link">
+                            <span>Rooms &amp; Booking</span>
+                          </div>
+                        </a>
+                      </li>
+                      <a href="dining-lounge.html">
+                        <li class="footer-li3">
+                          <div class="footer-link">
+                            <span>Dining &amp; Lounge</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="menu.html">
+                        <li class="footer-li4">
+                          <div class="footer-link"><span>Menu</span></div>
+                        </li>
+                      </a>
+                      <a href="wellness.html">
+                        <li class="footer-li5">
+                          <div class="footer-link"><span>Wellness</span></div>
+                        </li>
+                      </a>
+                      <a href="experiences.html">
+                        <li class="footer-li6">
+                          <div class="footer-link">
+                            <span>Experiences</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="events-nightlife.html">
+                        <li class="footer-li7">
+                          <div class="footer-link">
+                            <span>Events &amp; Nightlife</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="contact.html">
+                        <li class="footer-li8">
+                          <div class="footer-link"><span>Contact</span></div>
+                        </li>
+                      </a>
+                    </ul>
+                  </div>
+                  <div class="footer-contact-section">
+                    <h3 class="footer-section-title">Get in Touch</h3>
+                    <ul class="footer-contact-list">
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="M17.97 9.304A8 8 0 0 0 2 10c0 4.69 4.887 9.562 7.022 11.468m12.356-4.842a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                              ></path>
+                              <circle r="3" cx="10" cy="10"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Location</span>
+                          <span class="footer-contact-value">
+                            Ibadan, Nigeria
+                          </span>
+                        </div>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </div>
+                        <a href="tel:+2348060648413">
+                          <div
+                            class="footer-footer-contact-content2 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">
+                              Phone &amp; WhatsApp
+                            </span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>+234 806 064 8413</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                              ></path>
+                              <rect
+                                x="2"
+                                y="4"
+                                rx="2"
+                                width="20"
+                                height="16"
+                              ></rect>
+                            </g>
+                          </svg>
+                        </div>
+                        <a
+                          href="mailto:bookings.oxygenorbis@gmail.com?subject=Enquiry"
+                        >
+                          <div
+                            class="footer-footer-contact-content3 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">Email</span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>bookings.oxygenorbis@gmail.com</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path d="M12 6v6l4 2"></path>
+                              <circle r="10" cx="12" cy="12"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Open Hours</span>
+                          <span class="footer-contact-value">
+                            24/7 for accommodation
+                          </span>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-newsletter-section">
+                    <h3 class="footer-section-title">Stay Updated</h3>
+                    <p class="footer-newsletter-description">
+                      Subscribe to our newsletter for exclusive offers and
+                      updates.
+                    </p>
+                    <form
+                      id="footer-newsletter-form"
+                      class="footer-newsletter-form"
+                    >
+                      <div class="footer-newsletter-input-wrapper">
+                        <input
+                          type="email"
+                          id="footer-newsletter-email"
+                          required="true"
+                          aria-label="Email address"
+                          placeholder="Enter your email"
+                          class="footer-newsletter-input"
+                        />
+                        <button
+                          type="submit"
+                          aria-label="Subscribe to newsletter"
+                          class="footer-newsletter-button"
+                        >
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                      <div
+                        id="footer-newsletter-status"
+                        class="footer-newsletter-status"
+                      ></div>
+                    </form>
+                  </div>
+                </div>
+                <div class="footer-bottom">
+                  <div class="footer-bottom-content">
+                    <p class="footer-copyright">
+                      © 2025 Oxygen Orbis Resort. All Rights Reserved.
+                    </p>
+                    <div class="footer-bottom-links">
+                      <a href="#privacy">
+                        <div class="footer-bottom-link">
+                          <span>Privacy Policy</span>
+                        </div>
+                      </a>
+                      <span class="footer-bottom-divider">•</span>
+                      <a href="#terms">
+                        <div class="footer-bottom-link">
+                          <span>Terms of Service</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                id="footer-scroll-top"
+                aria-label="Scroll to top"
+                class="footer-scroll-top"
+              >
+                <svg
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="m5 12l7-7l7 7m-7 7V5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </footer>
+          </div>
+        </footer-wrapper>
+      </div>
+    </div>
+  </body>
+</html>

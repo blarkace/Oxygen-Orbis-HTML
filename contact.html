@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Contact - Oxygen Orbis</title>
+    <meta property="og:title" content="Contact - Oxygen Orbis" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./contact.css" rel="stylesheet" />
+
+      <div class="contact-container1">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div id="" class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <style>
+                  [data-theme="light"] .navigation__theme-icon--sun {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  [data-theme="light"] .navigation__theme-icon--moon {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--sun {
+                    opacity: 0;
+                    transform: scale(0.5) rotate(-180deg);
+                  }
+                  [data-theme="dark"] .navigation__theme-icon--moon {
+                    opacity: 1;
+                    transform: scale(1) rotate(0deg);
+                  }
+                  @media (prefers-reduced-motion: reduce) {
+                  .navigation, .navigation__logo, .navigation__link, .navigation__link::before, .navigation__link::after, .navigation__theme-toggle, .navigation__mobile-toggle, .navigation__mobile-menu, .navigation__mobile-item, .navigation__mobile-link, .navigation__mobile-link::before {
+                    transition: none;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="navigation-container4">
+              <div class="navigation-container5">
+                <script defer="" data-name="navigation">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Initialize theme from localStorage or system preference
+                      const initTheme = () => {
+                        const storedTheme = localStorage.getItem("theme")
+                        const prefersDark = window.matchMedia(
+                          "(prefers-color-scheme: dark)"
+                        ).matches
+                        const theme = storedTheme || (prefersDark ? "dark" : "light")
+
+                        document.documentElement.setAttribute("data-theme", theme)
+                        applyTheme(theme)
+                      }
+
+                      // Apply theme by updating active CSS variables
+                      const applyTheme = (theme) => {
+                        const root = document.documentElement
+                        const suffix = theme === "dark" ? "-dark" : "-light"
+
+                        // Update all active color variables to point to theme-specific sources
+                        const colorVariables = [
+                          "color-primary",
+                          "color-secondary",
+                          "color-accent",
+                          "color-neutral",
+                          "color-surface",
+                          "color-on-surface",
+                          "color-on-surface-secondary",
+                          "color-on-primary",
+                          "color-surface-elevated",
+                          "color-on-secondary",
+                          "color-on-accent",
+                          "color-border",
+                          "color-outline",
+                          "color-overlay",
+                          "color-backplate",
+                          "color-scrim",
+                          "color-border-active",
+                          "color-outline-active",
+                        ]
+
+                        colorVariables.forEach((variable) => {
+                          const sourceVar = `var(--${variable}${suffix})`
+                          root.style.setProperty(`--${variable}`, sourceVar)
+                        })
+                      }
+
+                      // Theme toggle functionality
+                      const themeToggle = document.getElementById("themeToggle")
+
+                      themeToggle.addEventListener("click", () => {
+                        const currentTheme = document.documentElement.getAttribute("data-theme")
+                        const newTheme = currentTheme === "light" ? "dark" : "light"
+
+                        document.documentElement.setAttribute("data-theme", newTheme)
+                        localStorage.setItem("theme", newTheme)
+                        applyTheme(newTheme)
+                      })
+
+                      // Mobile menu toggle functionality
+                      const mobileToggle = document.getElementById("mobileToggle")
+                      const mobileMenu = document.getElementById("mobileMenu")
+                      const body = document.body
+
+                      mobileToggle.addEventListener("click", () => {
+                        const isExpanded = mobileToggle.getAttribute("aria-expanded") === "true"
+
+                        mobileToggle.setAttribute("aria-expanded", !isExpanded)
+                        mobileMenu.classList.toggle("navigation__mobile-menu--active")
+
+                        // Prevent body scroll when menu is open
+                        if (!isExpanded) {
+                          body.style.overflow = "hidden"
+                        } else {
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Close mobile menu when clicking on a link
+                      const mobileLinks = document.querySelectorAll(".navigation__mobile-link")
+                      mobileLinks.forEach((link) => {
+                        link.addEventListener("click", () => {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        })
+                      })
+
+                      // Close mobile menu when clicking outside
+                      mobileMenu.addEventListener("click", (e) => {
+                        if (e.target === mobileMenu) {
+                          mobileToggle.setAttribute("aria-expanded", "false")
+                          mobileMenu.classList.remove("navigation__mobile-menu--active")
+                          body.style.overflow = ""
+                        }
+                      })
+
+                      // Scroll behavior for navigation background
+                      const navigation = document.getElementById("navigation")
+                      let lastScroll = 0
+
+                      const handleScroll = () => {
+                        const currentScroll = window.pageYOffset
+
+                        if (currentScroll > 50) {
+                          navigation.classList.add("navigation--scrolled")
+                        } else {
+                          navigation.classList.remove("navigation--scrolled")
+                        }
+
+                        lastScroll = currentScroll
+                      }
+
+                      // Throttle scroll event for performance
+                      let scrollTimeout
+                      window.addEventListener("scroll", () => {
+                        if (!scrollTimeout) {
+                          scrollTimeout = setTimeout(() => {
+                            handleScroll()
+                            scrollTimeout = null
+                          }, 10)
+                        }
+                      })
+
+                      // Initialize theme on page load
+                      initTheme()
+
+                      // Handle initial scroll state
+                      handleScroll()
+
+                      // Listen for system theme changes
+                      window
+                        .matchMedia("(prefers-color-scheme: dark)")
+                        .addEventListener("change", (e) => {
+                          if (!localStorage.getItem("theme")) {
+                            const newTheme = e.matches ? "dark" : "light"
+                            document.documentElement.setAttribute("data-theme", newTheme)
+                            applyTheme(newTheme)
+                          }
+                        })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <nav id="navigation" class="navigation">
+              <div class="navigation__container">
+                <a href="index.html">
+                  <div
+                    aria-label="Oxygen Orbis Resort Homepage"
+                    class="navigation__logo"
+                  >
+                    <span class="navigation__logo-text">Oxygen Orbis</span>
+                    <span class="navigation__logo-tagline">Resort</span>
+                  </div>
+                </a>
+                <ul id="navigationMenu" class="navigation__menu">
+                  <li class="navigation__item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation-navigationlink1 navigation__link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation-navigationlink2 navigation__link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="menu.html">
+                      <div class="navigation-navigationlink3 navigation__link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="wellness.html">
+                      <div class="navigation-navigationlink4 navigation__link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="experiences.html">
+                      <div class="navigation-navigationlink5 navigation__link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation-navigationlink6 navigation__link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__item">
+                    <a href="contact.html">
+                      <div class="navigation-navigationlink7 navigation__link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="navigation__actions">
+                  <button
+                    id="themeToggle"
+                    aria-label="Toggle dark mode"
+                    class="navigation__theme-toggle"
+                  >
+                    <span
+                      class="navigation-navigationtheme-icon1 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <circle r="4" cx="12" cy="12"></circle>
+                          <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                          ></path>
+                        </g>
+                      </svg>
+                    </span>
+                    <span
+                      class="navigation-navigationtheme-icon2 navigation__theme-icon--moon navigation__theme-icon--sun"
+                    >
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                  <button
+                    id="mobileToggle"
+                    aria-label="Toggle mobile menu"
+                    aria-expanded="false"
+                    class="navigation__mobile-toggle"
+                  >
+                    <span class="navigation-navigationmobile-icon1">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M4 5h16M4 12h16M4 19h16"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span class="navigation-navigationmobile-icon2">
+                      <svg
+                        width="24"
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M18 6L6 18M6 6l12 12"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        ></path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+              </div>
+              <div id="mobileMenu" class="navigation__mobile-menu">
+                <ul class="navigation__mobile-list">
+                  <li class="navigation__mobile-item">
+                    <a href="rooms-booking.html">
+                      <div class="navigation__mobile-link">
+                        <span>Rooms &amp; Booking</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="dining-lounge.html">
+                      <div class="navigation__mobile-link">
+                        <span>Dining &amp; Lounge</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="menu.html">
+                      <div class="navigation__mobile-link">
+                        <span>Menu</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="wellness.html">
+                      <div class="navigation__mobile-link">
+                        <span>Wellness</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="experiences.html">
+                      <div class="navigation__mobile-link">
+                        <span>Experiences</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="events-nightlife.html">
+                      <div class="navigation__mobile-link">
+                        <span>Events &amp; Nightlife</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="navigation__mobile-item">
+                    <a href="contact.html">
+                      <div class="navigation__mobile-link">
+                        <span>Contact</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="contact-container2">
+          <div class="contact-container3">
+            <style>
+                      @keyframes heroReveal {to {opacity: 1;
+              transform: translateY(0);}}@keyframes revealUp {to {opacity: 1;
+              transform: translateY(0);}}@keyframes fadeIn {to {opacity: 1;}}
+            </style>
+          </div>
+        </div>
+        <div class="contact-container4">
+          <div class="contact-container5">
+            <style>
+              @media (prefers-reduced-motion: reduce) {
+              *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+              }
+              .hero-video {
+                animation: none;
+              }
+              }
+              * {
+                transition: background-color var(--animation-duration-standard)
+                      var(--animation-curve-primary),
+                    color var(--animation-duration-standard) var(--animation-curve-primary),
+                    border-color var(--animation-duration-standard)
+                      var(--animation-curve-primary);
+              }
+              button, a, input, textarea {
+                transition: background-color var(--animation-duration-fast)
+                      var(--animation-curve-primary),
+                    color var(--animation-duration-fast) var(--animation-curve-primary),
+                    border-color var(--animation-duration-fast) var(--animation-curve-primary),
+                    transform var(--animation-duration-fast) var(--animation-curve-primary),
+                    box-shadow var(--animation-duration-fast) var(--animation-curve-primary);
+              }
+            </style>
+          </div>
+        </div>
+        <div class="contact-container6">
+          <div class="contact-container7">
+            <script defer="" data-name="contact-page">
+              document.addEventListener('DOMContentLoaded', function() {
+                (function(){
+                  // Parallax effect for hero video
+                  const heroVideo = document.querySelector(".hero-video")
+                  if (heroVideo) {
+                    window.addEventListener("scroll", () => {
+                      const scrolled = window.pageYOffset
+                      const rate = scrolled * 0.3
+                      if (scrolled < window.innerHeight) {
+                        heroVideo.style.transform = `translateY(${rate}px)`
+                      }
+                    })
+                  }
+
+                  // Form submission handling
+                  const contactForm = document.querySelector(".contact-form")
+                  if (contactForm) {
+                    contactForm.addEventListener("submit", (e) => {
+                      e.preventDefault()
+
+                      const submitButton = contactForm.querySelector('button[type="submit"]')
+                      const originalText = submitButton.innerHTML
+
+                      // Show loading state
+                      submitButton.disabled = true
+                      submitButton.innerHTML =
+                        '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg> Sending...'
+
+                      // Simulate form submission
+                      setTimeout(() => {
+                        submitButton.innerHTML =
+                          '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg> Request Sent!'
+
+                        setTimeout(() => {
+                          submitButton.disabled = false
+                          submitButton.innerHTML = originalText
+                          contactForm.reset()
+                        }, 2000)
+                      }, 1500)
+                    })
+                  }
+
+                  // Newsletter form handling
+                  const newsletterForm = document.querySelector(".newsletter-form")
+                  if (newsletterForm) {
+                    newsletterForm.addEventListener("submit", (e) => {
+                      e.preventDefault()
+
+                      const submitButton = newsletterForm.querySelector('button[type="submit"]')
+                      const originalText = submitButton.innerHTML
+
+                      submitButton.disabled = true
+                      submitButton.innerHTML =
+                        '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg> Subscribed!'
+
+                      setTimeout(() => {
+                        submitButton.disabled = false
+                        submitButton.innerHTML = originalText
+                        newsletterForm.reset()
+                      }, 2000)
+                    })
+                  }
+
+                  // Smooth parallax for map
+                  const locationMap = document.querySelector(".location-map")
+                  if (locationMap) {
+                    const observer = new IntersectionObserver(
+                      (entries) => {
+                        entries.forEach((entry) => {
+                          if (entry.isIntersecting) {
+                            window.addEventListener("scroll", () => {
+                              const rect = locationMap.getBoundingClientRect()
+                              const scrolled = window.pageYOffset
+                              if (rect.top < window.innerHeight && rect.bottom > 0) {
+                                const rate = (window.innerHeight - rect.top) * 0.05
+                                locationMap.style.setProperty("--parallax", `${rate}px`)
+                              }
+                            })
+                          }
+                        })
+                      },
+                      { threshold: 0.1 }
+                    )
+
+                    observer.observe(locationMap)
+                  }
+
+                  // Inquiry type selector interaction
+                  const inquiryOptions = document.querySelectorAll(
+                    '.inquiry-option input[type="radio"]'
+                  )
+                  inquiryOptions.forEach((option) => {
+                    option.addEventListener("change", (e) => {
+                      inquiryOptions.forEach((opt) => {
+                        opt.setAttribute("aria-checked", opt === e.target ? "true" : "false")
+                      })
+                    })
+                  })
+
+                  // Enhanced focus states for accessibility
+                  const focusableElements = document.querySelectorAll(
+                    'button, a, input, textarea, [tabindex]:not([tabindex="-1"])'
+                  )
+                  focusableElements.forEach((element) => {
+                    element.addEventListener("focus", () => {
+                      element.style.transition = "outline-offset 0.2s ease"
+                    })
+                  })
+
+                  // Scroll reveal for testimonials
+                  const testimonialCards = document.querySelectorAll(".testimonial-card")
+                  const testimonialObserver = new IntersectionObserver(
+                    (entries) => {
+                      entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                          entry.target.style.animationPlayState = "running"
+                        }
+                      })
+                    },
+                    { threshold: 0.1 }
+                  )
+
+                  testimonialCards.forEach((card) => {
+                    testimonialObserver.observe(card)
+                  })
+                })()
+              });
+            </script>
+          </div>
+        </div>
+        <section
+          id="hero-contact"
+          role="region"
+          aria-labelledby="hero-heading"
+          class="hero-contact"
+        >
+          <div class="hero-container1">
+            <div class="hero-media1">
+              <video
+                src="https://videos.pexels.com/video-files/10652454/10652454-hd_1920_1080_30fps.mp4"
+                loop="true"
+                muted="true"
+                autoplay="true"
+                playsinline="true"
+                class="hero-video1"
+              ></video>
+              <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-panel1">
+              <div class="hero-eyebrow"><span>Contact</span></div>
+              <h1 id="hero-heading" class="hero-title">
+                Welcome to Oxygen Orbis Resort
+              </h1>
+              <p class="hero-subtitle">Luxury. Leisure. Lifestyle.</p>
+              <p class="hero-description2">
+                <span>
+                  Experience a refined retreat. For reservations, events, or
+                </span>
+                <br />
+                <span>bespoke stays, our team is ready to assist you.</span>
+                Experience Ibadan's most refined retreat. For reservations,
+                events, or bespoke stays, our team is ready to assist you.
+              </p>
+              <div class="hero-contact-primary">
+                <p class="hero-contact-label">
+                  Contact us now to plan your stay
+                </p>
+                <a href="tel:+2348060648413">
+                  <div
+                    aria-label="Call or WhatsApp Oxygen Orbis Resort"
+                    class="hero-phone-link"
+                  >
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>+234 806 064 8413</span>
+                  </div>
+                </a>
+              </div>
+              <div class="hero-quick-actions">
+                <a href="#contact-form">
+                  <div class="btn-primary btn"><span>Send Inquiry</span></div>
+                </a>
+                <a href="#location-map">
+                  <div class="btn-outline btn"><span>View Location</span></div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="contact-form"
+          role="region"
+          aria-labelledby="form-heading"
+          class="contact-form-section"
+        >
+          <div class="form-container">
+            <div class="form-panel">
+              <div class="form-header">
+                <h2 id="form-heading" class="section-title">
+                  Inquiry &amp; Contact
+                </h2>
+                <p class="section-subtitle">
+                  We're available to curate your perfect stay. Select an inquiry
+                  type so our team can respond with tailored options and
+                  priority service.
+                </p>
+              </div>
+              <form aria-label="Contact inquiry form" class="contact-form">
+                <fieldset class="form-fieldset">
+                  <legend class="form-legend">Contact Details</legend>
+                  <div class="form-grid">
+                    <div class="form-group1">
+                      <label for="full-name" class="form-label">
+                        Full Name
+                      </label>
+                      <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        required="true"
+                        placeholder="Your name"
+                        aria-required="true"
+                        class="form-input"
+                      />
+                    </div>
+                    <div class="form-group1">
+                      <label for="phone" class="form-label">Phone Number</label>
+                      <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        required="true"
+                        placeholder="+234..."
+                        aria-required="true"
+                        class="form-input"
+                      />
+                    </div>
+                  </div>
+                  <div class="form-group1">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required="true"
+                      placeholder="your.email@example.com"
+                      aria-required="true"
+                      class="form-input"
+                    />
+                  </div>
+                </fieldset>
+                <fieldset class="form-fieldset">
+                  <legend class="form-legend">Inquiry Type</legend>
+                  <div
+                    role="radiogroup"
+                    aria-label="Select inquiry type"
+                    class="inquiry-selector"
+                  >
+                    <label class="inquiry-option">
+                      <input
+                        type="radio"
+                        name="inquiry-type"
+                        value="booking"
+                        checked="true"
+                        aria-checked="true"
+                      />
+                      <span class="contact-inquiry-label1">Booking</span>
+                    </label>
+                    <label class="inquiry-option">
+                      <input
+                        type="radio"
+                        name="inquiry-type"
+                        value="event"
+                        aria-checked="false"
+                      />
+                      <span class="contact-inquiry-label2">Event</span>
+                    </label>
+                  </div>
+                </fieldset>
+                <fieldset class="form-fieldset">
+                  <legend class="form-legend">Additional Details</legend>
+                  <div class="form-grid">
+                    <div class="form-group1">
+                      <label for="arrival-date" class="form-label">
+                        <span>Preferred Arrival Date</span>
+                        <span class="contact-form-optional1">(optional)</span>
+                      </label>
+                      <input
+                        type="date"
+                        id="arrival-date"
+                        name="arrival-date"
+                        class="form-input"
+                      />
+                    </div>
+                    <div class="form-group1">
+                      <label for="departure-date" class="form-label">
+                        <span>Preferred Departure Date</span>
+                        <span class="contact-form-optional2">(optional)</span>
+                      </label>
+                      <input
+                        type="date"
+                        id="departure-date"
+                        name="departure-date"
+                        class="form-input"
+                      />
+                    </div>
+                  </div>
+                  <div class="form-group1">
+                    <label for="message" class="form-label">
+                      Message / Special Requests
+                    </label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="5"
+                      required="true"
+                      placeholder="Tell us about your inquiry..."
+                      aria-required="true"
+                      class="form-textarea"
+                    ></textarea>
+                  </div>
+                  <div class="form-group1">
+                    <label for="referral" class="form-label">
+                      <span>How did you hear about us?</span>
+                      <span class="contact-form-optional3">(optional)</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="referral"
+                      name="referral"
+                      placeholder="Social media, friend, search, etc."
+                      class="form-input"
+                    />
+                  </div>
+                </fieldset>
+                <div class="form-actions">
+                  <button type="submit" class="btn-primary btn-lg btn">
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Submit Request</span>
+                  </button>
+                </div>
+                <p class="form-consent">
+                  By submitting you consent to be contacted by Oxygen Orbis
+                  Resort. Expect a personal response within 12 hours for Booking
+                  and Events, and within 48 hours for other inquiries.
+                </p>
+              </form>
+            </div>
+            <div class="form-aside">
+              <div class="aside-card">
+                <img
+                  alt="Elegant resort lounge with sea view"
+                  src="https://images.pexels.com/photos/2506992/pexels-photo-2506992.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  class="aside-image"
+                />
+                <div class="aside-overlay">
+                  <div class="aside-content">
+                    <svg
+                      width="32"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="32"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      class="aside-icon"
+                    >
+                      <path
+                        d="M12 6v6l4 2"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                      <circle r="10" cx="12" cy="12"></circle>
+                    </svg>
+                    <h3 class="aside-title">Need Immediate Assistance?</h3>
+                    <p class="aside-text">
+                      Call or WhatsApp for instant support
+                    </p>
+                    <a href="tel:+2348060648413">
+                      <div class="btn-accent btn">
+                        <span>+234 806 064 8413</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="location-map"
+          role="region"
+          aria-labelledby="location-heading"
+          class="location-section"
+        >
+          <div class="location-container">
+            <div class="location-map">
+              <img
+                alt="Luxury resort location view"
+                src="https://images.pexels.com/photos/3201919/pexels-photo-3201919.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                class="map-placeholder"
+              />
+              <div class="map-overlay1">
+                <svg
+                  width="48"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="48"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  class="map-icon"
+                >
+                  <path
+                    d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0zm.894.211v15M9 3.236v15"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="location-info">
+              <h2 id="location-heading" class="section-title">
+                Location — Ibadan, Nigeria
+              </h2>
+              <p class="location-description">
+                Find us nestled in the calm outskirts of Ibadan, where serene
+                landscapes meet effortless luxury. Oxygen Orbis Resort is a
+                short drive from the city center, offering tranquil seclusion
+                without sacrificing accessibility.
+              </p>
+              <div class="location-details">
+                <div class="location-detail-item">
+                  <svg
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    class="detail-icon"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 6v6l4 2"></path>
+                      <circle r="10" cx="12" cy="12"></circle>
+                    </g>
+                  </svg>
+                  <div class="detail-text">
+                    <h3 class="detail-title">Opening Hours</h3>
+                    <p class="detail-description">
+                      Accommodation: Open 24/7. Facility hours vary by service.
+                    </p>
+                  </div>
+                </div>
+                <div class="location-detail-item">
+                  <svg
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    class="detail-icon"
+                  >
+                    <path
+                      d="m3 11l19-9l-9 19l-2-8z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <div class="detail-text">
+                    <h3 class="detail-title">Directions &amp; Access</h3>
+                    <p class="detail-description">
+                      By Car: 30–45 minutes from Ibadan city center. Private
+                      valet and guest parking available.
+                    </p>
+                  </div>
+                </div>
+                <div class="location-detail-item">
+                  <svg
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    class="detail-icon"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M8 2v4m8-4v4"></path>
+                      <rect x="3" y="4" rx="2" width="18" height="18"></rect>
+                      <path d="M3 10h18"></path>
+                    </g>
+                  </svg>
+                  <div class="detail-text">
+                    <h3 class="detail-title">Airport Transfer</h3>
+                    <p class="detail-description">
+                      <span>
+                        45 minutes from Ibadan Airport. We arrange pickups on
+                        request.
+                      </span>
+                      <br />
+                      <span></span>
+                      45–60 minutes from Lagos Airport. We arrange complimentary
+                      pickups for suites.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="location-actions">
+                <a
+                  href="https://maps.google.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener"
+                    target="_blank"
+                    aria-label="Get directions to Oxygen Orbis Resort"
+                    class="btn-primary btn"
+                  >
+                    <svg
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m3 11l19-9l-9 19l-2-8z"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Get Directions</span>
+                  </div>
+                </a>
+                <a href="tel:+2348060648413">
+                  <div class="btn-outline btn">
+                    <span>Call for Assistance</span>
+                  </div>
+                </a>
+              </div>
+              <p class="location-note">
+                All guest transport and concierge services follow strict safety
+                protocols. For group transfers and event logistics, contact our
+                Events team.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          id="direct-contacts"
+          role="region"
+          aria-labelledby="contacts-heading"
+          class="contacts-section"
+        >
+          <div class="contacts-container">
+            <div class="contact-card contact-card--primary">
+              <div class="card-icon-wrapper">
+                <svg
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  class="card-icon1"
+                >
+                  <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="card-title">Call or WhatsApp</h3>
+              <p class="card-description">
+                Immediate assistance for bookings, VIP requests, and event
+                enquiries. Speak directly with our guest relations team for
+                personalised support and real-time availability.
+              </p>
+              <a href="tel:+2348060648413">
+                <div class="card-phone"><span>+234 806 064 8413</span></div>
+              </a>
+              <div class="card-actions">
+                <a href="tel:+2348060648413">
+                  <div
+                    aria-label="Call Oxygen Orbis Resort"
+                    class="btn-primary btn"
+                  >
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>Call Now</span>
+                  </div>
+                </a>
+                <a
+                  href="https://wa.me/2348060648413"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener"
+                    target="_blank"
+                    aria-label="Message on WhatsApp"
+                    class="btn-secondary btn"
+                  >
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092a10 10 0 1 0-4.777-4.719"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                    </svg>
+                    <span>WhatsApp</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="card-icon-wrapper">
+                <svg
+                  width="32"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  class="card-icon1"
+                >
+                  <g
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                    <rect x="2" y="4" rx="2" width="20" height="16"></rect>
+                  </g>
+                </svg>
+              </div>
+              <h3 class="card-title">Email Reservations</h3>
+              <p class="card-description">
+                Email our reservations team for detailed requests, group
+                bookings, press, or partnerships. Expect a refined, timely
+                response from our concierge specialists.
+              </p>
+              <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                <div class="card-email">
+                  <span>bookings.oxygenorbis@gmail.com</span>
+                </div>
+              </a>
+              <div class="card-actions">
+                <a href="mailto:bookings.oxygenorbis@gmail.com?subject=">
+                  <div aria-label="Email reservations" class="btn-primary btn">
+                    <svg
+                      width="18"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                        ></path>
+                        <rect x="2" y="4" rx="2" width="20" height="16"></rect>
+                      </g>
+                    </svg>
+                    <span>Send Email</span>
+                  </div>
+                </a>
+              </div>
+              <p class="card-note">
+                Premium service available 24/7 for accommodation. Facility hours
+                vary by service.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          id="newsletter-social"
+          role="region"
+          aria-labelledby="newsletter-heading"
+          class="newsletter-section"
+        >
+          <div class="newsletter-container">
+            <div class="newsletter-card">
+              <h2 id="newsletter-heading" class="newsletter-title">
+                Stay in the Loop
+              </h2>
+              <p class="newsletter-description">
+                Curated stories, exclusive offers, and early access to events.
+                Join the Oxygen Orbis newsletter for refined escapes, seasonal
+                packages, and dining previews delivered to your inbox.
+              </p>
+              <form aria-label="Newsletter signup" class="newsletter-form">
+                <div class="form-group1">
+                  <label for="newsletter-email" class="visually-hidden1">
+                    Email address
+                  </label>
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    name="newsletter-email"
+                    required="true"
+                    aria-label="Email address for newsletter"
+                    placeholder="Enter your email"
+                    aria-required="true"
+                    class="newsletter-input"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  aria-label="Subscribe to newsletter"
+                  class="btn-primary btn"
+                >
+                  <svg
+                    width="18"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <span>Subscribe</span>
+                </button>
+              </form>
+            </div>
+            <div class="social-panel">
+              <h3 class="social-title">Follow Our Living Moments</h3>
+              <p class="social-description">
+                Discover behind‑the‑scenes dining, wellness rituals, and
+                nightlife highlights.
+              </p>
+              <div class="social-grid">
+                <a
+                  href="https://instagram.com/oxygenorbis"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener"
+                    target="_blank"
+                    aria-label="Follow us on Instagram"
+                    class="social-tile"
+                  >
+                    <svg
+                      fill="none"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect
+                        x="2"
+                        y="2"
+                        rx="5"
+                        ry="5"
+                        width="20"
+                        height="20"
+                      ></rect>
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      ></path>
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                    <span class="social-label">Instagram</span>
+                  </div>
+                </a>
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener"
+                    target="_blank"
+                    aria-label="Follow us on Facebook"
+                    class="social-tile"
+                  >
+                    <svg
+                      fill="none"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                      ></path>
+                    </svg>
+                    <span class="social-label">Facebook</span>
+                  </div>
+                </a>
+                <a
+                  href="https://tiktok.com/@oxygenorbis"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <div
+                    rel="noopener"
+                    target="_blank"
+                    aria-label="Follow us on TikTok"
+                    class="social-tile"
+                  >
+                    <svg
+                      fill="none"
+                      width="24"
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="24"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                    <span class="social-label">TikTok</span>
+                  </div>
+                </a>
+              </div>
+              <div class="quick-links2">
+                <h4 class="quick-links-title1">Quick Links</h4>
+                <nav aria-label="Quick navigation" class="quick-links-nav">
+                  <a href="index.html">
+                    <div class="contact-quick-link1 quick-link1">
+                      <span>Home</span>
+                    </div>
+                  </a>
+                  <a href="rooms-booking.html">
+                    <div class="contact-quick-link2 quick-link1">
+                      <span>Rooms &amp; Booking</span>
+                    </div>
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="testimonials"
+          role="region"
+          aria-labelledby="testimonials-heading"
+          class="testimonials-section"
+        >
+          <div class="testimonials-container">
+            <div class="testimonials-header">
+              <h2 id="testimonials-heading" class="section-title">
+                Experiences That Speak for Themselves
+              </h2>
+              <p class="section-subtitle">
+                Refined moments shared by our distinguished guests
+              </p>
+            </div>
+            <div class="testimonials-grid">
+              <article class="testimonial-card1 testimonial-card--featured">
+                <div class="testimonial-content">
+                  <svg
+                    width="40"
+                    xmlns="http://www.w3.org/2000/svg"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    class="quote-icon"
+                  >
+                    <path
+                      d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></path>
+                  </svg>
+                  <blockquote class="testimonial-quote">
+                    An impeccable stay — flawless service, sumptuous rooms, and
+                    a pool that felt like our private oasis. Already planning
+                    our return.
+                  </blockquote>
+                  <cite class="testimonial-author">T. Adebayo, Lagos</cite>
+                </div>
+                <img
+                  alt="Luxury hotel room experience"
+                  src="https://images.pexels.com/photos/3771838/pexels-photo-3771838.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                  class="testimonial-image"
+                />
+              </article>
+              <article class="testimonial-card1">
+                <div class="testimonial-content">
+                  <blockquote class="testimonial-quote">
+                    Macfoster's tasting menu was a revelation. Elegant plating,
+                    bold flavors and a wine list that rivals any city
+                    restaurant.
+                  </blockquote>
+                  <cite class="testimonial-author">Sarah M., Abuja</cite>
+                </div>
+              </article>
+              <article class="testimonial-card1">
+                <div class="testimonial-content">
+                  <blockquote class="testimonial-quote">
+                    The spa therapists were world-class. I left lighter, calmer
+                    and completely restored — true luxury without pretension.
+                  </blockquote>
+                  <cite class="testimonial-author">Daniel O., London</cite>
+                </div>
+              </article>
+              <article class="testimonial-card1">
+                <div class="testimonial-content">
+                  <blockquote class="testimonial-quote">
+                    Vibrant nights at Castle Rock — great DJs, exceptional crowd
+                    and VIP treatment that made our birthday unforgettable.
+                  </blockquote>
+                  <cite class="testimonial-author">L. Eze, Ibadan</cite>
+                </div>
+              </article>
+              <article class="testimonial-card1">
+                <div class="testimonial-content">
+                  <blockquote class="testimonial-quote">
+                    Perfect for family time. The tea garden and Animal Spot kept
+                    the kids delighted while we relaxed by the pool.
+                  </blockquote>
+                  <cite class="testimonial-author">
+                    M. &amp; K. Johnson, Port Harcourt
+                  </cite>
+                </div>
+              </article>
+              <article class="testimonial-card1">
+                <div class="testimonial-content">
+                  <blockquote class="testimonial-quote">
+                    Seamless booking, attentive staff, and a cinematic setting —
+                    Oxygen Orbis is Ibadan's finest address for leisure and
+                    style.
+                  </blockquote>
+                  <cite class="testimonial-author">Priya N., Lagos</cite>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container1">
+            <div class="footer-container2">
+              <div class="footer-container3">
+                <style>
+                  @media (prefers-reduced-motion: reduce) {
+                  .footer-luxury * {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="footer-container4">
+              <div class="footer-container5">
+                <script defer="" data-name="footer-oxygen-orbis">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    (function(){
+                      // Newsletter Form Handling
+                      const newsletterForm = document.getElementById("footer-newsletter-form")
+                      const newsletterStatus = document.getElementById("footer-newsletter-status")
+
+                      if (newsletterForm && newsletterStatus) {
+                        newsletterForm.addEventListener("submit", function (e) {
+                          e.preventDefault()
+
+                          const emailInput = document.getElementById("footer-newsletter-email")
+                          const email = emailInput.value.trim()
+
+                          // Simple email validation
+                          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+                          if (emailRegex.test(email)) {
+                            newsletterStatus.textContent = "Thank you for subscribing!"
+                            newsletterStatus.className = "footer-newsletter-status success"
+                            emailInput.value = ""
+
+                            // Clear message after 5 seconds
+                            setTimeout(function () {
+                              newsletterStatus.textContent = ""
+                              newsletterStatus.className = "footer-newsletter-status"
+                            }, 5000)
+                          } else {
+                            newsletterStatus.textContent = "Please enter a valid email address."
+                            newsletterStatus.className = "footer-newsletter-status error"
+                          }
+                        })
+                      }
+
+                      // Scroll to Top Button
+                      const scrollTopButton = document.getElementById("footer-scroll-top")
+
+                      if (scrollTopButton) {
+                        // Show/hide button based on scroll position
+                        window.addEventListener("scroll", function () {
+                          if (window.scrollY > 500) {
+                            scrollTopButton.classList.add("visible")
+                          } else {
+                            scrollTopButton.classList.remove("visible")
+                          }
+                        })
+
+                        // Scroll to top smoothly
+                        scrollTopButton.addEventListener("click", function () {
+                          window.scrollTo({
+                            top: 0,
+                            behavior: "smooth",
+                          })
+                        })
+                      }
+
+                      // Animate elements on scroll
+                      const observerOptions = {
+                        threshold: 0.1,
+                        rootMargin: "0px 0px -50px 0px",
+                      }
+
+                      const observer = new IntersectionObserver(function (entries) {
+                        entries.forEach(function (entry) {
+                          if (entry.isIntersecting) {
+                            entry.target.style.opacity = "1"
+                            entry.target.style.transform = "translateY(0)"
+                          }
+                        })
+                      }, observerOptions)
+
+                      // Observe footer sections
+                      const footerSections = document.querySelectorAll(
+                        ".footer-brand-section, .footer-links-section, .footer-contact-section, .footer-newsletter-section"
+                      )
+                      footerSections.forEach(function (section) {
+                        section.style.opacity = "0"
+                        section.style.transform = "translateY(2rem)"
+                        section.style.transition = "opacity 0.8s ease-out, transform 0.8s ease-out"
+                        observer.observe(section)
+                      })
+                    })()
+                  });
+                </script>
+              </div>
+            </div>
+            <footer id="footer-oxygen-orbis" class="footer-luxury">
+              <div class="footer-decorative-overlay"></div>
+              <div class="footer-container">
+                <div class="footer-content">
+                  <div class="footer-brand-section">
+                    <div class="footer-logo-wrapper">
+                      <h2 class="footer-logo-text">Oxygen Orbis Resort</h2>
+                      <div class="footer-logo-accent"></div>
+                    </div>
+                    <p class="footer-tagline">Luxury. Leisure. Lifestyle.</p>
+                    <p class="footer-description">
+                      Experience world-class hospitality in the heart of Ibadan,
+                      where every moment is crafted for your comfort and every
+                      detail speaks of elegance.
+                    </p>
+                    <div class="footer-social-section">
+                      <h3 class="footer-social-title">Connect With Us</h3>
+                      <div class="footer-social-links">
+                        <a
+                          href="https://www.instagram.com/oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Instagram"
+                            class="footer-footer-social-link1 footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              >
+                                <rect
+                                  x="2"
+                                  y="2"
+                                  rx="5"
+                                  ry="5"
+                                  width="20"
+                                  height="20"
+                                ></rect>
+                                <path
+                                  d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"
+                                ></path>
+                              </g>
+                            </svg>
+                            <span>Instagram</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on Facebook"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>Facebook</span>
+                          </div>
+                        </a>
+                        <a
+                          href="https://tiktok.com/@oxygenorbis"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                        >
+                          <div
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Follow us on TikTok"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              width="24"
+                              xmlns="http://www.w3.org/2000/svg"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                d="M12 2v20m0-20a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.5V18a6 6 0 1 1-6-6c.34 0 .68.03 1 .09"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              ></path>
+                            </svg>
+                            <span>TikTok</span>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="footer-links-section">
+                    <h3 class="footer-section-title">Quick Links</h3>
+                    <ul class="footer-links-list">
+                      <a href="index.html">
+                        <li class="footer-li1">
+                          <div class="footer-link"><span>Home</span></div>
+                        </li>
+                      </a>
+                      <li>
+                        <a href="rooms-booking.html">
+                          <div class="footer-footer-link2 footer-link">
+                            <span>Rooms &amp; Booking</span>
+                          </div>
+                        </a>
+                      </li>
+                      <a href="dining-lounge.html">
+                        <li class="footer-li3">
+                          <div class="footer-link">
+                            <span>Dining &amp; Lounge</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="menu.html">
+                        <li class="footer-li4">
+                          <div class="footer-link"><span>Menu</span></div>
+                        </li>
+                      </a>
+                      <a href="wellness.html">
+                        <li class="footer-li5">
+                          <div class="footer-link"><span>Wellness</span></div>
+                        </li>
+                      </a>
+                      <a href="experiences.html">
+                        <li class="footer-li6">
+                          <div class="footer-link">
+                            <span>Experiences</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="events-nightlife.html">
+                        <li class="footer-li7">
+                          <div class="footer-link">
+                            <span>Events &amp; Nightlife</span>
+                          </div>
+                        </li>
+                      </a>
+                      <a href="contact.html">
+                        <li class="footer-li8">
+                          <div class="footer-link"><span>Contact</span></div>
+                        </li>
+                      </a>
+                    </ul>
+                  </div>
+                  <div class="footer-contact-section">
+                    <h3 class="footer-section-title">Get in Touch</h3>
+                    <ul class="footer-contact-list">
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="M17.97 9.304A8 8 0 0 0 2 10c0 4.69 4.887 9.562 7.022 11.468m12.356-4.842a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                              ></path>
+                              <circle r="3" cx="10" cy="10"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Location</span>
+                          <span class="footer-contact-value">
+                            Ibadan, Nigeria
+                          </span>
+                        </div>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </div>
+                        <a href="tel:+2348060648413">
+                          <div
+                            class="footer-footer-contact-content2 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">
+                              Phone &amp; WhatsApp
+                            </span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>+234 806 064 8413</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path
+                                d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                              ></path>
+                              <rect
+                                x="2"
+                                y="4"
+                                rx="2"
+                                width="20"
+                                height="16"
+                              ></rect>
+                            </g>
+                          </svg>
+                        </div>
+                        <a
+                          href="mailto:bookings.oxygenorbis@gmail.com?subject=Enquiry"
+                        >
+                          <div
+                            class="footer-footer-contact-content3 footer-contact-content"
+                          >
+                            <span class="footer-contact-label">Email</span>
+                            <div
+                              class="footer-contact-link footer-contact-value"
+                            >
+                              <span>bookings.oxygenorbis@gmail.com</span>
+                            </div>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            >
+                              <path d="M12 6v6l4 2"></path>
+                              <circle r="10" cx="12" cy="12"></circle>
+                            </g>
+                          </svg>
+                        </div>
+                        <div class="footer-contact-content">
+                          <span class="footer-contact-label">Open Hours</span>
+                          <span class="footer-contact-value">
+                            24/7 for accommodation
+                          </span>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-newsletter-section">
+                    <h3 class="footer-section-title">Stay Updated</h3>
+                    <p class="footer-newsletter-description">
+                      Subscribe to our newsletter for exclusive offers and
+                      updates.
+                    </p>
+                    <form
+                      id="footer-newsletter-form"
+                      class="footer-newsletter-form"
+                    >
+                      <div class="footer-newsletter-input-wrapper">
+                        <input
+                          type="email"
+                          id="footer-newsletter-email"
+                          required="true"
+                          aria-label="Email address"
+                          placeholder="Enter your email"
+                          class="footer-newsletter-input"
+                        />
+                        <button
+                          type="submit"
+                          aria-label="Subscribe to newsletter"
+                          class="footer-newsletter-button"
+                        >
+                          <svg
+                            width="24"
+                            xmlns="http://www.w3.org/2000/svg"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            ></path>
+                          </svg>
+                        </button>
+                      </div>
+                      <div
+                        id="footer-newsletter-status"
+                        class="footer-newsletter-status"
+                      ></div>
+                    </form>
+                  </div>
+                </div>
+                <div class="footer-bottom">
+                  <div class="footer-bottom-content">
+                    <p class="footer-copyright">
+                      © 2025 Oxygen Orbis Resort. All Rights Reserved.
+                    </p>
+                    <div class="footer-bottom-links">
+                      <a href="#privacy">
+                        <div class="footer-bottom-link">
+                          <span>Privacy Policy</span>
+                        </div>
+                      </a>
+                      <span class="footer-bottom-divider">•</span>
+                      <a href="#terms">
+                        <div class="footer-bottom-link">
+                          <span>Terms of Service</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                id="footer-scroll-top"
+                aria-label="Scroll to top"
+                class="footer-scroll-top"
+              >
+                <svg
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="m5 12l7-7l7 7m-7 7V5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </footer>
+          </div>
+        </footer-wrapper>
+      </div>
+    </div>
+  </body>
+</html>
